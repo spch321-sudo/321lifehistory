@@ -15,8 +15,8 @@
 <meta name="apple-mobile-web-app-title" content="321生活文明史">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321生活文明史">
-<meta property="og:image" content="../img/cover-sc.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.0.202612260946">
+<meta property="og:image" content="../img/cover-tc.jpg">
+<link rel="stylesheet" href="../spk.css?v=1.0.202612261722">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@900&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light;--bg:#fff;--card:#f6f1f0;--ink:#24181b;--sub:#6d5b5f;--line:#e2d5d6;--red:#9e2b33;--redt:#9e2b33;--yel:#f2b632;--teal:#0f7a78;--tealt:#0c6b69;--sea:#d8edf0;--land:#e6d9c9;--fs:18px;--ser:"Noto Serif SC","Songti SC","SimSun",serif;
@@ -46,6 +46,7 @@ a{color:var(--tealt)}img{max-width:100%;display:block}p{margin:.6em 0}
 .scroll{display:flex;overflow-x:auto;gap:8px;scrollbar-width:none;padding:4px 16px;margin:0 -16px}.scroll::-webkit-scrollbar{display:none}
 .chip{flex:none;border:2px solid var(--line);background:var(--bg);border-radius:24px;padding:4px 15px;min-height:44px;font-size:.86em}
 .chip.on{background:var(--red);border-color:var(--red);color:#fff}
+#splash{position:fixed;inset:0;z-index:95;background:#0b1a3a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;overflow:auto}#splash img{width:min(86vw,58vh,520px);border-radius:22px;box-shadow:0 10px 50px rgba(0,0,0,.6)}#splash p{margin:0;font:900 1.1em/1.6 var(--ser)}#splash .btn{padding:10px 44px;font-size:1.1em}
 /* 长河 */
 #riv{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--red)}#riv::-webkit-scrollbar{display:none}
 #riv img{flex:none;width:100%;max-width:none;aspect-ratio:16/9;scroll-snap-align:start;object-fit:cover}
@@ -109,10 +110,10 @@ blockquote{margin:16px 0;padding:14px 16px;background:var(--card);border-radius:
 <nav id="nav"></nav>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet" role="dialog" aria-modal="true"></div></div>
 <div id="toast" role="status"></div>
-<script src="../tts321.js?v=1.0.202612260946"></script>
-<script src="../bgm321.js?v=1.0.202612260946"></script>
+<script src="../tts321.js?v=1.0.202612261722"></script>
+<script src="../bgm321.js?v=1.0.202612261722"></script>
 <script>
-var APPVER='1.0.202612260946',LANG='sc',KEY='lc321',APPNAME='321生活文明史',XZ={busy:0,m:[]};
+var APPVER='1.0.202612261722',LANG='sc',KEY='lc321',APPNAME='321生活文明史',XZ={busy:0,m:[]};
 var CFG={tts:'https://azure-tts.spch321.workers.dev',xz:'https://xiaozhi-proxy.spch321.workers.dev',site:'https://spch321-sudo.github.io/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0,hl:{},hlc:0,gift:{},era:1},T={},MAP=null,cur='river',arg='',arg2='',app,DOC={key:'',t:''};
 var KS=['食','衣','住','行','育','乐'],KC={'食':'#b8442c','衣':'#31469a','住':'#8a5320','行':'#0f7a78','育':'#7d2f70','乐':'#b06a00'},KI={'食':'M8 26h32c0 9-7 15-16 15S8 35 8 26zM16 41h16M18 20c-3-4 3-6 0-11M26 20c-3-4 3-6 0-11M33 20l8-13','衣':'M17 7l7 6 7-6 12 9-6 9-4-2v18H15V23l-4 2-6-9zM15 33h18','住':'M5 24L24 7l19 17M11 20v21h26V20M20 41V29h8v12','行':'M5 32h38l-6 9H12zM23 32V6M23 9c10 3 14 9 15 17H23M19 13c-5 4-8 8-9 13h9','育':'M24 13C18 8 11 7 5 8v29c6-1 13 0 19 5 6-5 13-6 19-5V8c-6-1-13 0-19 5zM24 13v29','乐':'M18 36V10l22-5v26M18 17l22-5M18 36a6 5 0 1 1-12 0 6 5 0 0 1 12 0zM40 31a6 5 0 1 1-12 0 6 5 0 0 1 12 0z'};
@@ -245,7 +246,7 @@ function cnt(o,r){var n=0,k;for(k in o)if(o[k]&&(!r||r.test(k)))n++;return n}
 function vMe(){title('我的');var m=0,k,V=[['xc','晓辰（女声）'],['tw','云哲（台湾男声）'],['cn','云帆（男声）']];for(k in ST.hl)m+=cnt(ST.hl[k]);
  app.innerHTML='<div class="w"><h2>我的脚踪</h2><div class="pst" style="margin:16px 0"><span><b>'+cnt(ST.read,/^g/)+'</b>读完短文</span><span><b>'+cnt(ST.pray)+'</b>代祷民族</span><span><b>'+m+'</b>画线领受</span><span><b>'+(ST.best||0)+'</b>测验最高</span></div><div class="acts"><button class="btn" onclick="QZ=null;go(\'quiz\')">十题小测验</button><button class="btn o" onclick="go(\'marks\')">我的画线</button></div>'
  +'<h2 style="margin-top:30px">设置</h2><p>字的大小</p><div class="scroll">'+['标准','大','特大','超大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>画面</p><div class="scroll"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">浅色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><p>朗读的声音</p><div class="scroll">'+V.map(function(v){return '<button class="chip'+(ST.tts.voice===v[0]?' on':'')+'" onclick="stopSpeak();ST.tts.voice=\''+v[0]+'\';save();vMe()">'+v[1]+'</button>'}).join('')+'</div>'
- +'<h2 style="margin-top:30px">更多</h2><div class="acts"><button class="btn o" onclick="bgm()">背景音乐</button><button class="btn o" onclick="go(\'help\')">使用说明</button><button class="btn o" onclick="go(\'src\')">数据源</button><button class="btn o" onclick="chkUpd(1)">检查更新</button><button class="btn o" onclick="forceUpd()">强制更新</button></div><p>姊妹 App</p><div class="acts">'+[['321civilization','人类文明史'],['321worldhistory','世界历史'],['321worldgeo','世界地理'],['321universe','认识宇宙']].map(function(a){return '<a class="btn o" target="_blank" rel="noopener" href="'+CFG.site+a[0]+'/'+(LANG==='sc'?'sc/':'')+'">'+a[1]+'</a>'}).join('')+'</div><p class="sub">版本 '+APPVER+'<br>贵格会新埔教会・国度321空中团契</p></div>'}
+ +'<h2 style="margin-top:30px">更多</h2><div class="acts"><button class="btn o" onclick="bgm()">背景音乐</button><button class="btn o" onclick="splash()">封面</button><button class="btn o" onclick="go(\'help\')">使用说明</button><button class="btn o" onclick="go(\'src\')">数据源</button><button class="btn o" onclick="chkUpd(1)">检查更新</button><button class="btn o" onclick="forceUpd()">强制更新</button></div><p>姊妹 App</p><div class="acts">'+[['321civilization','人类文明史'],['321worldhistory','世界历史'],['321worldgeo','世界地理'],['321universe','认识宇宙']].map(function(a){return '<a class="btn o" target="_blank" rel="noopener" href="'+CFG.site+a[0]+'/'+(LANG==='sc'?'sc/':'')+'">'+a[1]+'</a>'}).join('')+'</div><p class="sub">版本 '+APPVER+'<br>贵格会新埔教会・国度321空中团契</p></div>'}
 function vSrc(){title('数据源');app.innerHTML='<div class="w"><h2>数据源与编写原则</h2><p>经文取自和合本，由 321交互圣经的经文数据直接取出。</p><p>今天的世界数字，出处写在每个数字下面：Our World in Data、国际电信联盟、世界银行与联合国教科文组织、联合国 SOFI 2026、威克里夫与 ProgressBible。内文另引用：食物浪费约五分之一（联合国环境署 2024 年报告）、国际移民约三亿零四百万人（联合国 2024 年）、失学约两亿七千万人（联合国教科文组织 2026 年报告）、每六人有一人感到孤单（世界卫生组织 2025 年）。</p><p>生活史与各族特色，由编写者根据通行的历史与民族志常识整理，年代多用约数。一个民族里面有许多地方、世代和家庭的差别，这里只选几样有代表性的，不能代表每一个人。</p><p>人物服饰是示意的插画，不是考据图。地图取自 Natural Earth（公有领域），不代表任何疆界立场。</p><p>发现错误，请告诉带领的同工，我们会更正。</p></div>'}
 function vHelp(){title('使用说明');var S=[['长河','左右滑动上面的图画，或按 ‹ › 换时代。','下面有食、衣、住、行、育、乐六行，点一行就打开来读。','按「看整条线」，可以从第一个时代读到今天，也可以朗读。'],['万族','点地图上的圆点，或下面的人物。','在「找一找」输入咖啡、帐棚、合唱，看哪些民族有它。','按「并排看」，可以比较两个民族。'],['今天','点一点早上用过的东西，看它的家乡。','往下有世界的数字，和现代生活的反省。'],['恩典','八篇短文，有经文、想一想和祷告。'],['画线与图卡','文章里的每一句都可以点：选颜色就画线，也能写领受、朗读、分享、做成图卡。'],['加到手机桌面','iPhone：用 Safari 打开，按「分享」，选「加入主画面」。','Android：用 Chrome 打开，按右上角「⋮」，选「加到主画面」。']];app.innerHTML='<div class="w"><h2>使用说明</h2>'+S.map(function(s){return '<div class="box"><h3>'+s[0]+'</h3><ol style="margin:0;padding-left:1.4em">'+s.slice(1).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></div>'}).join('')+'</div>'}
 
@@ -314,9 +315,11 @@ function initUpd(){if(!/^https?:/.test(location.protocol))return;
  window.addEventListener('online',function(){chkUpd()})}
 
 
+/* ── 开场 ── */
+function splash(){var d=document.createElement('div');d.id='splash';d.innerHTML='<img src="../img/cover-tc.jpg" alt="生活文明史"><p>食、衣、住、行、育、乐，<br>看见上帝在万国万民的恩典。</p><button class="btn r">进入</button>';d.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d);ST.seen=1;save()};document.body.appendChild(d);d.querySelector('button').focus()}
 /* ── 启动 ── */
 app=$('app');load();skin();
-var need=2;function ready(){if(--need)return;if(!T||!T.eras){app.innerHTML='<div class="w"><h2>内容没有加载</h2><p>请连上网络，再刷新一次。</p></div>';return}route();initUpd();setTimeout(function(){var s=document.createElement('script');s.src='../pron321.js?v='+APPVER;document.body.appendChild(s)},2500)}
+var need=2;function ready(){if(--need)return;if(!T||!T.eras){app.innerHTML='<div class="w"><h2>内容没有加载</h2><p>请连上网络，再刷新一次。</p></div>';return}route();if(!ST.seen&&!location.hash)splash();initUpd();setTimeout(function(){var s=document.createElement('script');s.src='../pron321.js?v='+APPVER;document.body.appendChild(s)},2500)}
 getj('data/text.json',function(d){T=d;ready()});getj('../data/map.json',function(d){MAP=d||[];ready()});
 </script>
 </body>

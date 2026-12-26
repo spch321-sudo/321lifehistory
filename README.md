@@ -18,7 +18,8 @@
 `python3 tools/build.py` 產生 `index.html`、`data/`、`sc/`、`sw.js`、`version.json`（版本號一致）。不要手改這些產出檔。
 
 - 需要 `pip install opencc-python-reimplemented`；和合本資料放 `/home/claude/cuv`（或環境變數 `CUV321`），取自 321互動聖經的 `toc.json` 與 `bible.zh.*.json`（存成 `law.json` 等）。經文一律由程式取出。
-- 插畫：`python3 tools/art.py` 產生長河與三十個人物（`src/gen/fig.json`）；八格轉成 1600x900 的 PNG 後，再跑 `tools/art2.py` 產生 `img/`、封面和圖示。
+- 插畫：`python3 tools/art.py` 產生長河與三十個人物（`src/gen/fig.json`）；八格轉成 1600x900 的 PNG 後，再跑 `tools/art2.py` 產生 `img/e1–e8.jpg`。
+- 封面與圖示：主視覺在 `src/art/cover-tc.jpg`、`cover-en.jpg`，換圖後跑 `python3 tools/icons.py`。
 - `tts321.js`、`bgm321.js`、`spk.css`、`pron321.js` 是各 321 App 共用模組，不在這裡修改。程式一律用 ES5。
 - 存檔鍵 `lc321`，快取前綴 `lc321-`，都不可和別的 App 相同。
 
