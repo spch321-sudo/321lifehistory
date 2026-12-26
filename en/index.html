@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321 The History of Human Civilization">
 <meta property="og:image" content="../img/cover-en.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.0.202612261729">
+<link rel="stylesheet" href="../spk.css?v=1.0.202612261731">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@900&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light;--bg:#fff;--card:#f6f1f0;--ink:#24181b;--sub:#6d5b5f;--line:#e2d5d6;--red:#9e2b33;--redt:#9e2b33;--yel:#f2b632;--teal:#0f7a78;--tealt:#0c6b69;--sea:#d8edf0;--land:#e6d9c9;--fs:18px;--ser:"Noto Serif",Georgia,serif;
@@ -47,7 +47,7 @@ a{color:var(--tealt)}img{max-width:100%;display:block}p{margin:.6em 0}
 .chip{flex:none;border:2px solid var(--line);background:var(--bg);border-radius:24px;padding:4px 15px;min-height:44px;font-size:.86em}
 .chip.on{background:var(--red);border-color:var(--red);color:#fff}
 #splash{position:fixed;inset:0;z-index:95;background:#0b1a3a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;overflow:auto}#splash img{width:min(86vw,58vh,520px);border-radius:22px;box-shadow:0 10px 50px rgba(0,0,0,.6)}#splash p{margin:0;font:900 1.1em/1.6 var(--ser)}#splash .btn{padding:10px 44px;font-size:1.1em}
-.ln .k{font-size:15px}#top b{font-size:17px}.cmp .m{line-height:1.7}
+.ln .k{font-size:15px!important}#top b{font-size:17px}.cmp .m{line-height:1.7!important}
 /* River */
 #riv{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--red)}#riv::-webkit-scrollbar{display:none}
 #riv img{flex:none;width:100%;max-width:none;aspect-ratio:16/9;scroll-snap-align:start;object-fit:cover}
@@ -111,10 +111,10 @@ blockquote{margin:16px 0;padding:14px 16px;background:var(--card);border-radius:
 <nav id="nav"></nav>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet" role="dialog" aria-modal="true"></div></div>
 <div id="toast" role="status"></div>
-<script src="../tts321.js?v=1.0.202612261729"></script>
-<script src="../bgm321.js?v=1.0.202612261729"></script>
+<script src="../tts321.js?v=1.0.202612261731"></script>
+<script src="../bgm321.js?v=1.0.202612261731"></script>
 <script>
-var APPVER='1.0.202612261729',LANG='en',KEY='lc321',APPNAME='321 The History of Human Civilization',SHORT='Human Civilization',XZ={busy:0,m:[]};
+var APPVER='1.0.202612261731',LANG='en',KEY='lc321',APPNAME='321 The History of Human Civilization',SHORT='Human Civilization',XZ={busy:0,m:[]};
 var CFG={tts:'https://azure-tts.spch321.workers.dev',xz:'https://xiaozhi-proxy.spch321.workers.dev',site:'https://spch321-sudo.github.io/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0,hl:{},hlc:0,gift:{},era:1},T={},MAP=null,cur='river',arg='',arg2='',app,DOC={key:'',t:''};
 var KS=['食','衣','住','行','育','樂'],KC={'食':'#b8442c','衣':'#31469a','住':'#8a5320','行':'#0f7a78','育':'#7d2f70','樂':'#b06a00'},KI={'食':'M8 26h32c0 9-7 15-16 15S8 35 8 26zM16 41h16M18 20c-3-4 3-6 0-11M26 20c-3-4 3-6 0-11M33 20l8-13','衣':'M17 7l7 6 7-6 12 9-6 9-4-2v18H15V23l-4 2-6-9zM15 33h18','住':'M5 24L24 7l19 17M11 20v21h26V20M20 41V29h8v12','行':'M5 32h38l-6 9H12zM23 32V6M23 9c10 3 14 9 15 17H23M19 13c-5 4-8 8-9 13h9','育':'M24 13C18 8 11 7 5 8v29c6-1 13 0 19 5 6-5 13-6 19-5V8c-6-1-13 0-19 5zM24 13v29','樂':'M18 36V10l22-5v26M18 17l22-5M18 36a6 5 0 1 1-12 0 6 5 0 0 1 12 0zM40 31a6 5 0 1 1-12 0 6 5 0 0 1 12 0z'};

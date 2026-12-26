@@ -1,5 +1,5 @@
-var V='lc321-1.0.202612261729';
-var VER='1.0.202612261729';
+var V='lc321-1.0.202612261731';
+var VER='1.0.202612261731';
 var CORE=['./','index.html','spk.css','tts321.js','bgm321.js','pron321.js','data/text.json','data/map.json','manifest.json','icon-192.png','img/cover-tc.jpg','img/e1.jpg','img/e2.jpg','img/e3.jpg','img/e4.jpg','img/e5.jpg','img/e6.jpg','img/e7.jpg','img/e8.jpg'];
 function NK(u){var p=u.pathname,m;if(p.slice(-1)==='/')p+='index.html';m=p.match(/\/(sc|en)\/index\.html$/);if(m)return m[1]+'/index.html';return 'index.html'}
 self.addEventListener('install',function(e){e.waitUntil(caches.open(V).then(function(c){return Promise.all(CORE.map(function(u){return fetch(new Request(u,{cache:'reload'})).then(function(r){if(r&&r.ok)return c.put(u,r)}).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
