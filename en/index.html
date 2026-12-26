@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>321 The History of Human Civilization</title>
+<meta name="claude:search" content="An interactive history of daily life through food, clothing, home, travel, learning and joy. Swipe an illustrated river of eight eras, explore and compare thirty peoples, see world figures, read short reflections, take a quiz, highlight and listen. English edition with Bible verses.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Food, clothing, home, travel, learning and joy across eight eras and thirty peoples: seeing the grace of God among all nations.">
+<meta name="theme-color" content="#9e2b33">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="../favicon-en.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-en.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="321 The History of Human Civilization">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="321 The History of Human Civilization">
+<meta property="og:image" content="../img/cover-en.jpg">
+<link rel="stylesheet" href="../spk.css?v=1.0.202612261729">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@900&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:light;--bg:#fff;--card:#f6f1f0;--ink:#24181b;--sub:#6d5b5f;--line:#e2d5d6;--red:#9e2b33;--redt:#9e2b33;--yel:#f2b632;--teal:#0f7a78;--tealt:#0c6b69;--sea:#d8edf0;--land:#e6d9c9;--fs:18px;--ser:"Noto Serif",Georgia,serif;
+--spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0c4d4c;--spk-bar-on:#ffd35c;--spk-now:#ffe39a;--spk-bar-z:55;--spk-bar-gap-right:60px}
+body.dark{color-scheme:dark;--bg:#1a1114;--card:#2a1d21;--ink:#f5eaea;--sub:#c3adb1;--line:#463339;--redt:#ff9d9f;--tealt:#7fd6d2;--sea:#173338;--land:#5b4a45;--spk-now:#6b5316}
+body.fs1{--fs:21px}body.fs2{--fs:24px}body.fs3{--fs:27px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}html{scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:var(--fs)/1.75 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+h2,h3{font-family:var(--ser);font-weight:900;line-height:1.3;margin:0}h2{font-size:1.7em}h3{font-size:1.2em}
+a{color:var(--tealt)}img{max-width:100%;display:block}p{margin:.6em 0}
+#top{position:sticky;top:0;z-index:40;background:var(--red);color:#fff;display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px max(14px,env(safe-area-inset-left))}
+#top b{font:900 20px/1.2 var(--ser);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#top button{border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:12px;min-width:44px;height:44px;font-size:17px;padding:0 10px}
+#nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+#nav button{flex:1;max-width:150px;border:0;background:none;padding:8px 0 6px;font-size:13px;line-height:1.3;color:var(--sub)}
+#nav svg{display:block;margin:0 auto 2px;width:26px;height:26px}
+#nav .on{color:var(--redt);font-weight:700}
+#app{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
+.w{max-width:900px;margin:0 auto;padding:20px 16px}
+.sub{color:var(--sub);font-size:.86em}
+.ic{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2px solid var(--teal);background:var(--teal);color:#fff;border-radius:14px;padding:8px 16px;min-height:48px;font-size:.92em;text-decoration:none;line-height:1.4}
+.btn.o{background:transparent;color:var(--tealt);border-color:currentColor}.btn.r{background:var(--red);border-color:var(--red);color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.scroll{display:flex;overflow-x:auto;gap:8px;scrollbar-width:none;padding:4px 16px;margin:0 -16px}.scroll::-webkit-scrollbar{display:none}
+.chip{flex:none;border:2px solid var(--line);background:var(--bg);border-radius:24px;padding:4px 15px;min-height:44px;font-size:.86em}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+#splash{position:fixed;inset:0;z-index:95;background:#0b1a3a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;overflow:auto}#splash img{width:min(86vw,58vh,520px);border-radius:22px;box-shadow:0 10px 50px rgba(0,0,0,.6)}#splash p{margin:0;font:900 1.1em/1.6 var(--ser)}#splash .btn{padding:10px 44px;font-size:1.1em}
+.ln .k{font-size:15px}#top b{font-size:17px}.cmp .m{line-height:1.7}
+/* River */
+#riv{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--red)}#riv::-webkit-scrollbar{display:none}
+#riv img{flex:none;width:100%;max-width:none;aspect-ratio:16/9;scroll-snap-align:start;object-fit:cover}
+@media(min-width:1000px){#riv img{width:50%}}
+.eb{background:var(--red);color:#fff}.eb .w{padding-block:14px 18px}
+.eb .yr{color:#ffe0a0;font-size:.9em;margin:0}.eb p{margin:.3em 0 0}
+.er{display:flex;align-items:flex-start;gap:10px}.er>div{flex:1}.er button{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:none;color:#fff;font-size:24px;line-height:1}.er button:disabled{opacity:.3}
+.dots{display:flex;gap:5px;margin-top:12px}.dots button{flex:1;height:32px;border:0;background:none;padding:12px 0}.dots i{display:block;height:8px;border-radius:4px;background:rgba(255,255,255,.35)}.dots .on i{background:var(--yel)}
+.ln{border:0;width:100%;display:flex;text-align:left;background:none;padding:0;border-bottom:1px solid var(--line)}
+.ln .k{flex:none;width:78px;background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 0;font:900 1.25em/1.2 var(--ser)}
+.ln .k svg{width:34px;height:34px;margin-bottom:2px}
+.ln .t{flex:1;padding:12px 14px;line-height:1.55}.ln .t b{display:block;font:900 1.1em/1.4 var(--ser)}.ln .t span{color:var(--sub);font-size:.9em}
+.ln .v{align-self:center;padding-right:16px;color:var(--c);font-size:22px}body.dark .ln .v{color:var(--yel)}
+.lx{padding:4px 16px 18px;border-left:78px solid var(--c);border-bottom:1px solid var(--line)}.lx p{margin:12px 0}
+@media(max-width:480px){.lx{border-left-width:10px}}
+@media(min-width:900px){#lns{max-width:1100px;margin:0 auto}}
+.hero{background:var(--c,var(--red));color:#fff}.hero .w{padding-block:26px}.hero .sub{color:#fff;opacity:.92;font-size:.95em}.hero svg.big{width:92px;height:92px;flex:none}
+.hr{display:flex;align-items:center;gap:18px}
+blockquote{margin:16px 0;padding:14px 16px;background:var(--card);border-radius:14px;font-family:var(--ser);font-weight:400}blockquote p{margin:0}blockquote small{display:block;color:var(--sub);margin-top:6px;font-family:inherit}
+#read p{margin:14px 0}#read h3{margin:26px 0 4px}
+.st{position:relative;padding:0 0 10px 26px;border-left:4px solid var(--c)}.st:before{content:"";position:absolute;left:-12px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--yel);border:4px solid var(--c)}
+.st small{color:var(--sub)}.st h3{margin:0!important}
+.sum{background:var(--yel);color:#2b1a05}.sum .w{padding-block:22px}.sum h3{margin-bottom:4px}.sum .btn{background:#2b1a05;border-color:#2b1a05;color:#fff}
+.tb{background:var(--teal);color:#fff}.tb a,.tb .btn.o{color:#fff}.tb .sub{color:#d8f2ef}
+/* Peoples */
+.mapw{position:relative;background:var(--sea)}.mapw svg{display:block;width:100%;height:auto;max-height:62vh}.mapw path{fill:var(--land);stroke:var(--sea);stroke-width:.5px;vector-effect:non-scaling-stroke}
+.mapw circle{stroke:#fff;stroke-width:2px;vector-effect:non-scaling-stroke;cursor:pointer}.mapw .hit{fill:transparent;stroke:none}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px;margin-top:14px}
+.pc{border:0;border-radius:18px;background:var(--c);color:#fff;padding:12px 10px 0;text-align:center;display:flex;flex-direction:column;overflow:hidden;line-height:1.4}
+.pc b{font:900 1.05em/1.35 var(--ser)}.pc span{font-size:.78em;flex:1}.pc svg{height:132px;width:100%;margin-top:8px;display:block}
+.pf{flex:none;width:128px}.pf svg{width:100%;display:block;overflow:visible}.pf svg,.pc svg,.cmp .h svg{background:radial-gradient(circle at 50% 56%,rgba(255,246,222,.62) 0 34%,transparent 35%)}
+.six{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 26px}
+.sx{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.sx i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font:900 21px/1 var(--ser)}.sx i svg{width:26px;height:26px}.sx p{margin:0;flex:1;align-self:center;line-height:1.6}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.cmp .h{text-align:center;border-radius:16px 16px 0 0;background:var(--c);color:#fff;padding-top:10px}.cmp .h svg{height:120px;display:block;margin:auto}.cmp .m{grid-column:1/3;background:var(--c);color:#fff;text-align:center;font:900 1.05em/1.9 var(--ser);margin-top:10px;border-radius:8px}.cmp p{font-size:.93em;line-height:1.6;margin:8px 0}
+.srch{width:100%;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);min-height:50px;font-size:max(16px,1em)}
+/* Today */
+.gf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.gf button{border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:10px;text-align:left;line-height:1.45;min-height:96px}.gf small{display:block;color:var(--sub)}.gf b{display:block}.gf .on{background:var(--yel);border-color:var(--yel);color:#2b1a05}.gf .on small{color:#4e3508}
+.cnt{font:900 2.6em/1.1 var(--ser)}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 30px;margin-top:10px}.fx .n{font:900 2.8em/1.1 var(--ser);color:var(--redt)}.fx .n small{font-size:.42em}.fx p{margin:4px 0;line-height:1.55}
+.br{display:flex;align-items:center;gap:8px;font-size:.8em;margin:5px 0;line-height:1.3}.br span{flex:none;width:4.8em}.br div{flex:1;background:var(--card);border-radius:6px}.br i{display:block;height:16px;border-radius:6px;background:var(--teal)}.br em{flex:none;width:3.6em;font-style:normal;font-weight:700}
+.md{margin:0 0 28px}.md h3{display:flex;align-items:center;gap:10px;color:#fff;background:var(--c);border-radius:14px 14px 0 0;padding:10px 14px}.md h3 svg{width:28px;height:28px;flex:none}.md div{background:var(--card);padding:4px 16px 10px;border-radius:0 0 14px 14px}.md strong{color:var(--redt)}
+.gl{display:flex;gap:14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:14px 0;align-items:center;line-height:1.5}.gl i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;text-align:center;font:900 22px/46px var(--ser)}.gl.done i{background:var(--teal)}.gl b{display:block;font:900 1.12em/1.4 var(--ser)}.gl span{flex:1;color:var(--sub);font-size:.92em}.gl b{color:var(--ink);font-size:1.18em}
+.box{background:var(--card);border-radius:16px;padding:14px 16px;margin:16px 0}.box h3{margin:0 0 6px!important}
+.q button{display:block;width:100%;text-align:left;margin:10px 0;border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:10px 14px;min-height:54px}.q .ok{border-color:#2e7d32;background:#dff3e0;color:#123}.q .no{border-color:#c62828;background:#fde3e3;color:#311}
+.pst{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:.8em;line-height:1.4}.pst b{display:block;font:900 2em/1.2 var(--ser);color:var(--redt)}
+.ms{cursor:pointer;border-radius:4px}.sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);margin:4px 6px 4px 0}
+.hl-0{background:#ffe08a}.hl-1{background:#bfe6c0}.hl-2{background:#bcdcf7}.hl-3{background:#f9c9d8}.hl-4{background:#d9ccf2}.hl-5{background:#e6bdb8}.hl-6{background:#e3cdb0}.hl-7{background:#d3d3d3}.ms[class*=hl-]{color:#24181b}.hasn{border-bottom:2px dashed #7a4a00}
+.msg{max-width:94%;padding:10px 14px;border-radius:16px;margin:10px 0;background:var(--card)}.msg.u{background:var(--teal);color:#fff;margin-left:auto;width:fit-content}.msg p{margin:.5em 0}.msg blockquote{background:var(--bg);margin:8px 0;padding:8px 12px}.msg h4{margin:.6em 0 .2em;font-family:var(--ser)}
+#cin{display:flex;gap:8px;position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));background:var(--bg);padding:8px 0}#cin textarea{flex:1 1 0;width:0;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg);resize:none;font-size:max(16px,.95em)}#cin button{flex:none;white-space:nowrap}
+#ov{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center}#ov.on{display:flex}
+#sheet{background:var(--bg);width:100%;max-width:640px;max-height:86vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}#sheet .x{float:right;border:0;background:var(--card);border-radius:50%;width:44px;height:44px}#sheet textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);font-size:max(16px,1em)}
+#toast{position:fixed;left:50%;bottom:calc(140px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#24181b;color:#fff;padding:9px 18px;border-radius:22px;font-size:16px;z-index:99;opacity:0;transition:opacity .3s;pointer-events:none;max-width:88vw;text-align:center}#toast.on{opacity:.95}
+@media(max-width:480px){.spkbar{gap:4px!important}.spkbar b{display:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="top"><b id="ttl">321 The History of Human Civilization</b><button onclick="go('ask')">Ask AI</button><button onclick="fsz()" aria-label="Text size">Aa</button><button onclick="swLang()" aria-label="Language">EN</button></div>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div id="ov" onclick="if(event.target===this)shut()"><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status"></div>
+<script src="../tts321.js?v=1.0.202612261729"></script>
+<script src="../bgm321.js?v=1.0.202612261729"></script>
+<script>
+var APPVER='1.0.202612261729',LANG='en',KEY='lc321',APPNAME='321 The History of Human Civilization',SHORT='Human Civilization',XZ={busy:0,m:[]};
+var CFG={tts:'https://azure-tts.spch321.workers.dev',xz:'https://xiaozhi-proxy.spch321.workers.dev',site:'https://spch321-sudo.github.io/'};
+var ST={fs:0,dark:0,read:{},pray:{},best:0,hl:{},hlc:0,gift:{},era:1},T={},MAP=null,cur='river',arg='',arg2='',app,DOC={key:'',t:''};
+var KS=['食','衣','住','行','育','樂'],KC={'食':'#b8442c','衣':'#31469a','住':'#8a5320','行':'#0f7a78','育':'#7d2f70','樂':'#b06a00'},KI={'食':'M8 26h32c0 9-7 15-16 15S8 35 8 26zM16 41h16M18 20c-3-4 3-6 0-11M26 20c-3-4 3-6 0-11M33 20l8-13','衣':'M17 7l7 6 7-6 12 9-6 9-4-2v18H15V23l-4 2-6-9zM15 33h18','住':'M5 24L24 7l19 17M11 20v21h26V20M20 41V29h8v12','行':'M5 32h38l-6 9H12zM23 32V6M23 9c10 3 14 9 15 17H23M19 13c-5 4-8 8-9 13h9','育':'M24 13C18 8 11 7 5 8v29c6-1 13 0 19 5 6-5 13-6 19-5V8c-6-1-13 0-19 5zM24 13v29','樂':'M18 36V10l22-5v26M18 17l22-5M18 36a6 5 0 1 1-12 0 6 5 0 0 1 12 0zM40 31a6 5 0 1 1-12 0 6 5 0 0 1 12 0z'};
+var NV=[['river','River','M4 14c7-6 13 6 20 0s13 6 20 0M4 25c7-6 13 6 20 0s13 6 20 0M4 36c7-6 13 6 20 0s13 6 20 0'],['tribes','Peoples','M24 5a19 19 0 1 0 0 38 19 19 0 0 0 0-38zM5 24h38M24 5c-13 12-13 26 0 38 13-12 13-26 0-38'],['today','Today','M24 15a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM24 4v4M24 40v4M4 24h4M40 24h4M10 10l3 3M35 35l3 3M10 38l3-3M35 13l3-3'],['grace','Grace','M24 5v38M13 17h22'],['me','Me','M24 6a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM7 43c1-10 8-14 17-14s16 4 17 14']];
+function $(i){return document.getElementById(i)}
+function ico(d,c){return '<svg class="ic '+(c||'')+'" viewBox="0 0 48 48" aria-hidden="true"><path d="'+d+'"/></svg>'}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function load(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in o)ST[k]=o[k]}catch(e){}['read','pray','hl','gift'].forEach(function(k){if(!ST[k]||typeof ST[k]!=='object')ST[k]={}});if(!ST.tts)ST.tts={human:1,voice:'en'==='sc'?'cn':'xc',rate:0,follow:1};if(!(ST.era>=1&&ST.era<=8))ST.era=1;if(ST.chat&&ST.chat.length)XZ.m=ST.chat}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
+function toast(m){var t=$('toast');t.textContent=m;t.className='on';clearTimeout(toast.t);toast.t=setTimeout(function(){t.className=''},2800)}
+function getj(u,cb){var x=new XMLHttpRequest();x.open('GET',u+'?v='+APPVER);x.onload=function(){var d=null;try{d=JSON.parse(x.responseText)}catch(e){}cb(d)};x.onerror=function(){cb(null)};x.send()}
+function skin(){document.body.className=(ST.dark?'dark ':'')+'fs'+(ST.fs||0)}
+function fsz(){ST.fs=((ST.fs||0)+1)%4;save();skin();toast(['Standard text','Large text','Larger text','Extra large text'][ST.fs])}
+function swLang(){var up=LANG==='tc'?'':'../';sheet('<h3>Language</h3><div class="acts" style="flex-direction:column;align-items:stretch">'+[['繁體中文','tc'],['简体中文','sc'],['English','en']].map(function(l){return l[1]===LANG?'<button class="btn" onclick="shut()">✓ '+l[0]+'</button>':'<a class="btn o" onclick="stopSpeak()" href="'+up+(l[1]==='tc'?'':l[1]+'/')+'index.html'+esc(location.hash)+'">'+l[0]+'</a>'}).join('')+'</div>')}
+var lastF=null;
+function sheet(h){lastF=document.activeElement;$('sheet').innerHTML='<button class="x" onclick="shut()" aria-label="Close">✕</button>'+h;$('ov').className='on';$('sheet').querySelector('.x').focus()}
+function shut(){$('ov').className='';if(lastF&&lastF.focus)try{lastF.focus({preventScroll:true})}catch(e){}}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});
+function go(t,a,b){stopSpeak();var h='#'+t+(a!=null?'-'+a:'')+(b!=null?'-'+b:'');if(location.hash===h)route();else location.hash=h}
+var KNM={'食':'Food','衣':'Clothing','住':'Home','行':'Travel','育':'Learning','樂':'Joy'};
+function kn(k){return KNM[k]}
+function kb(k){return LANG==='en'?ico(KI[k]):kn(k)}
+function n6(k){return KS.indexOf(k)+1}
+function route(){stopSpeak();var h=(location.hash||'#river').slice(1).split('-');cur=h[0]||'river';arg=h[1]||'';arg2=h[2]||'';shut();DOC={key:'',t:APPNAME};
+ var V={river:vRiver,line:vLine,tribes:vTribes,p:vPeople,vs:vVs,today:vToday,grace:vGrace,g:vG,me:vMe,quiz:vQuiz,ask:vAsk,marks:vMarks,src:vSrc,help:vHelp};if(!V[cur])cur='river';
+ var tab={line:'river',p:'tribes',vs:'tribes',g:'grace',quiz:'me',marks:'me',src:'me',help:'me',ask:''}[cur];if(tab==null)tab=cur;
+ $('nav').innerHTML=NV.map(function(n){return '<button'+(n[0]===tab?' class="on" aria-current="page"':'')+' onclick="go(\''+n[0]+'\')">'+ico(n[2])+n[1]+'</button>'}).join('');
+ window.scrollTo(0,0);V[cur]();if($('read')){wrapMs();paintHl()}}
+window.addEventListener('hashchange',route);
+function title(s){$('ttl').textContent=s}
+function vbox(k){var v=T.verses[k];if(!v)return '';return '<blockquote><p>'+esc(v[1])+'</p><small data-noread>'+esc(v[0])+' (WEB) <button class="btn o" style="min-height:44px;padding:4px 12px;margin-left:6px" onclick="picOpen(\''+k+'\')">Make a card</button></small></blockquote>'}
+function readBar(ask){return '<div class="acts" data-noread><button class="btn" onclick="speak()">▶ Listen</button><button class="btn o" onclick="bgm()">Music</button>'+(ask?'<button class="btn o" onclick="askNow(this.getAttribute(\'data-q\'))" data-q="'+esc(ask)+'">Ask AI</button>':'')+'</div>'}
+
+/* ── River ── */
+var OPEN={};
+function cell(k,e){return T.life[k][e-1]}
+function vRiver(){title(SHORT);if(arg&&+arg>=1&&+arg<=8)ST.era=+arg;var h='<div id="riv" tabindex="0" aria-label="Eight eras of daily life; swipe left or right to change era">',i;for(i=1;i<=8;i++)h+='<img src="../img/e'+i+'.jpg" alt="'+esc(T.eras[i-1].n+', scenes of daily life')+'"'+(Math.abs(i-ST.era)>1?' loading="lazy"':'')+'>';
+ h+='</div><section class="eb"><div class="w"><div class="er"><button id="pv" onclick="eraTo(ST.era-1)" aria-label="Previous era">‹</button><div id="et"></div><button id="nx" onclick="eraTo(ST.era+1)" aria-label="Next era">›</button></div><div class="dots" id="dots"></div></div></section><section id="lns" aria-live="polite"></section>';
+ h+='<section class="tb"><div class="w">'+prayHTML()+'</div></section><section><div class="w"><h2>Follow one thread through eight eras</h2><p class="sub">Pick something you do every day and follow it from the first campfire to now.</p><div class="acts">'+KS.map(function(k,i){return '<button class="btn" style="background:'+KC[k]+';border-color:'+KC[k]+'" onclick="go(\'line\','+(i+1)+')">'+kn(k)+'</button>'}).join('')+'</div></div></section>';
+ app.innerHTML=h;var r=$('riv');eraDraw();setTimeout(function(){r.scrollLeft=r.children[ST.era-1].offsetLeft-r.offsetLeft;r.onscroll=function(){clearTimeout(vRiver.t);vRiver.t=setTimeout(function(){if(vRiver.lock)return;var e=Math.round(r.scrollLeft/r.children[0].offsetWidth)+1;if(e!==ST.era&&e>=1&&e<=8&&r.scrollLeft+r.clientWidth<r.scrollWidth-4){ST.era=e;save();eraDraw()}},130)}},0);
+ r.onkeydown=function(e){if(e.key==='ArrowRight'){e.preventDefault();eraTo(ST.era+1)}if(e.key==='ArrowLeft'){e.preventDefault();eraTo(ST.era-1)}}}
+function eraTo(e){if(e<1||e>8)return;ST.era=e;save();stopSpeak();eraDraw();var r=$('riv'),x=r.children[e-1].offsetLeft-r.offsetLeft;vRiver.lock=1;clearTimeout(eraTo.t);eraTo.t=setTimeout(function(){vRiver.lock=0},900);try{r.scrollTo({left:x,behavior:window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}catch(x2){r.scrollLeft=x}}
+function eraDraw(){var e=T.eras[ST.era-1],i,h='';$('et').innerHTML='<p class="yr">'+esc(e.y)+'</p><h2>'+esc(e.n)+'</h2><p>'+esc(e.s)+'</p>';$('pv').disabled=ST.era===1;$('nx').disabled=ST.era===8;
+ for(i=1;i<=8;i++)h+='<button'+(i===ST.era?' class="on"':'')+' onclick="eraTo('+i+')" aria-label="'+esc(T.eras[i-1].n)+'"><i></i></button>';$('dots').innerHTML=h;lnsDraw()}
+function lnsDraw(){$('lns').innerHTML=KS.map(function(k){var c=cell(k,ST.era),o=OPEN[k];return '<button class="ln" style="--c:'+KC[k]+'" aria-expanded="'+(o?'true':'false')+'" onclick="OPEN[\''+k+'\']=!OPEN[\''+k+'\'];lnsDraw()"><span class="k">'+ico(KI[k])+kn(k)+'</span><span class="t"><b>'+esc(c.t)+'</b><span>'+esc(c.s)+'</span></span><span class="v">'+(o?'▴':'▾')+'</span></button>'+(o?'<div class="lx" style="--c:'+KC[k]+'"><p>'+esc(c.p)+'</p><button class="btn o" onclick="go(\'line\','+n6(k)+','+ST.era+')">Listen and follow “'+kn(k)+'” from start to today ›</button></div>':'')}).join('')}
+function dayN(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
+function prayHTML(){var p=T.peoples[dayN()%T.peoples.length];return '<div class="hr"><div class="pf">'+T.fig[p.id]+'</div><div style="flex:1"><p class="sub" style="margin:0">Pray for this people today</p><h2>'+esc(p.n)+'</h2><p>'+esc(p.pray)+'</p><button class="btn o" onclick="go(\'p\',\''+p.id+'\')">See how they live ›</button></div></div>'}
+/* ── 一條線 ── */
+function vLine(){var k=KS[(+arg||1)-1]||'食',L=T.lines[k];title(kn(k)+': '+L.t);DOC={key:'line-'+k,t:kn(k)+', '+L.t};
+ var h='<section class="hero" style="--c:'+KC[k]+'"><div class="w"><div class="hr">'+ico(KI[k],'big')+'<div><h2>'+esc(L.t)+'</h2><p class="sub">'+esc(L.s)+'</p></div></div></div></section><div class="w"><div class="scroll" style="padding-top:0">'+KS.map(function(x,i){return '<button class="chip'+(x===k?' on':'')+'" onclick="go(\'line\','+(i+1)+')">'+kn(x)+'</button>'}).join('')+'</div>'+readBar('Using a vivid picture, tell me one story from the history of “'+kn(k)+'” in daily life, and lead me to a truth of the Bible.')+'<div id="read">'+vbox(L.v);
+ T.eras.forEach(function(e,i){var c=cell(k,i+1);h+='<div class="st" id="s'+(i+1)+'" style="--c:'+KC[k]+'"><small data-noread>'+esc(e.n+' · '+e.y)+'</small><h3>'+esc(c.t)+'</h3><p>'+esc(c.p)+'</p></div>'});
+ h+='</div></div><section class="sum"><div class="w"><h3>Do it today</h3><p>'+esc(L.d)+'</p><button class="btn" onclick="ST.read[\'line-'+k+'\']=1;save();toast(\'Noted. May the Lord give you strength\')">I will do this</button></div></section>';
+ app.innerHTML=h;if(arg2&&$('s'+arg2))setTimeout(function(){$('s'+arg2).scrollIntoView()},60)}
+
+/* ── Peoples ── */
+var PF={ct:'',q:''};
+function PI(id){for(var i=0;i<T.peoples.length;i++)if(T.peoples[i].id===id)return T.peoples[i];return null}
+function xy(p){return [(p[1]+180)*1000/360,(90-p[0])*MAPK]}
+var MAPK=1000/360;
+function mapSVG(pts,vb){vb=vb||[0,20,1000,390];if(!MAP)return '';return '<div class="mapw"><svg viewBox="'+vb.join(' ')+'" role="img" aria-label="World map">'+MAP.map(function(m){return '<path d="'+m[1]+'"/>'}).join('')+pts+'</svg></div>'}
+function pts(L,r){return L.map(function(p){var a=xy(p.ll),s=' cx="'+a[0].toFixed(1)+'" cy="'+a[1].toFixed(1)+'"';return '<g onclick="go(\'p\',\''+p.id+'\')"><circle'+s+' r="'+r+'" fill="'+p.c+'"/><circle class="hit"'+s+' r="'+r*2+'"><title>'+esc(p.n)+'</title></circle></g>'}).join('')}
+function vTribes(){title('Peoples');var CT=['Asia','Africa','Europe','Americas','Oceania'];
+ app.innerHTML='<section class="hero"><div class="w"><h2>Thirty peoples, thirty ways of living</h2><p class="sub">Tap a friend to see how they eat, dress, live, travel, teach their children and celebrate, and how God has remembered their people.</p></div></section>'+mapSVG(pts(T.peoples,9))+'<div class="w"><div class="scroll"><button class="chip'+(!PF.ct?' on':'')+'" onclick="PF.ct=\'\';vTribes()">All</button>'+CT.map(function(c){return '<button class="chip'+(PF.ct===c?' on':'')+'" onclick="PF.ct=\''+c+'\';vTribes()">'+c+'</button>'}).join('')+'</div><p><input class="srch" id="pq" type="search" aria-label="Search peoples and customs" placeholder="Try: coffee, tent, song…" value="'+esc(PF.q)+'" oninput="PF.q=this.value;$(\'pgr\').innerHTML=pgHTML()"></p><div class="acts"><button class="btn o" onclick="go(\'vs\')">Compare two peoples</button></div><div class="pg" id="pgr">'+pgHTML()+'</div></div>'}
+function pgHTML(){var q=PF.q.trim().toLowerCase();return T.peoples.filter(function(p){return (!PF.ct||p.ct===PF.ct)&&(!q||(p.n+p.s+p.six.join(' ')+p.g).toLowerCase().indexOf(q)>=0)}).map(function(p){return '<button class="pc" style="--c:'+p.c+'" onclick="go(\'p\',\''+p.id+'\')"><b>'+esc(p.n)+(ST.pray[p.id]?' ✓':'')+'</b><span>'+esc(p.s)+'</span>'+T.fig[p.id]+'</button>'}).join('')||'<p>Nothing found. Try another word.</p>'}
+function vPeople(){var p=PI(arg)||T.peoples[0],i=T.peoples.indexOf(p),N=T.peoples.length,a=T.peoples[(i+N-1)%N],b=T.peoples[(i+1)%N],c=xy(p.ll);title(p.n);DOC={key:'p-'+p.id,t:p.n};
+ app.innerHTML='<section class="hero" style="--c:'+p.c+'"><div class="w" style="padding-bottom:0"><div class="hr" style="align-items:flex-end"><div class="pf">'+T.fig[p.id]+'</div><div style="flex:1;padding-bottom:22px"><p class="sub" style="margin:0">'+p.ct+'</p><h2>'+esc(p.n)+'</h2><p class="sub">'+esc(p.s)+'</p></div></div></div></section><div class="w">'+readBar('Tell me more about the daily life of “'+p.n+'” and what God has done among them.')+'<div id="read"><div class="six">'+KS.map(function(k,j){return '<div class="sx" style="--c:'+KC[k]+'"><i>'+kb(k)+'</i><p>'+esc(p.six[j])+'</p></div>'}).join('')+'</div><h3>God’s grace among them</h3><p>'+esc(p.g)+'</p><h3>Pray for them</h3><p>'+esc(p.pray)+'</p></div><div class="acts"><button class="btn r" onclick="ST.pray[\''+p.id+'\']=ST.pray[\''+p.id+'\']?0:1;save();vPeople();wrapMs();paintHl()">'+(ST.pray[p.id]?'✓ I have prayed for them':'I prayed for them')+'</button><button class="btn o" onclick="go(\'vs\',\''+p.id+'\',\''+(p.id==='tw'?'et':'tw')+'\')">Compare with another people</button></div></div>'+mapSVG(pts([p],5),[Math.max(0,Math.min(700,c[0]-150)),Math.max(0,Math.min(340,c[1]-60)),300,120])+'<div class="w"><div class="acts"><button class="btn o" onclick="go(\'p\',\''+a.id+'\')">‹ '+esc(a.n)+'</button><button class="btn o" onclick="go(\'p\',\''+b.id+'\')">'+esc(b.n)+' ›</button></div></div>'}
+function vVs(){var a=PI(arg)||PI('mn'),b=PI(arg2)||PI('jp');title('Compare');
+ function sel(id,o){return '<select class="srch" id="vs'+id+'" aria-label="Choose a people" onchange="go(\'vs\',$(\'vsA\').value,$(\'vsB\').value)">'+T.peoples.map(function(p){return '<option value="'+p.id+'"'+(p===o?' selected':'')+'>'+esc(p.n)+'</option>'}).join('')+'</select>'}
+ app.innerHTML='<div class="w"><h2>Two peoples, one Creator</h2><p class="sub">Change the names below. Look for what differs, and for what is the same.</p><div class="cmp"><div>'+sel('A',a)+'</div><div>'+sel('B',b)+'</div></div><div class="cmp" style="margin-top:12px"><div class="h" style="--c:'+a.c+'">'+T.fig[a.id]+'</div><div class="h" style="--c:'+b.c+'">'+T.fig[b.id]+'</div>'+KS.map(function(k,j){return '<div class="m" style="--c:'+KC[k]+'">'+kn(k)+'</div><p>'+esc(a.six[j])+'</p><p>'+esc(b.six[j])+'</p>'}).join('')+'<div class="m" style="--c:var(--red)">Grace</div><p>'+esc(a.g)+'</p><p>'+esc(b.g)+'</p></div>'+vbox('徒 17:26-27')+'</div>'}
+
+/* ── Today ── */
+function gifts(){var n=0,k;for(k in ST.gift)if(ST.gift[k])n++;return n}
+function vToday(){title('Today');DOC={key:'today',t:'Life today'};var M=T.morning;
+ app.innerHTML='<section class="hero" style="--c:#0f7a78"><div class="w"><h2>Before you leave home, the nations have already given you gifts</h2><p class="sub">From half past six to half past seven, tap the things you have used and see where they came from.</p><p class="cnt" id="gn"></p></div></section><div id="gm"></div><div class="w"><div id="gi" class="box" aria-live="polite"><p>Tap something, and its homeland lights up on the map.</p></div><div class="gf">'+M.map(function(m,i){return '<button id="gb'+i+'" onclick="gift('+i+')"><small>'+m.h+'</small><b>'+esc(m.n)+'</b><small id="gs'+i+'"></small></button>'}).join('')+'</div><div class="acts"><button class="btn o" onclick="ST.gift={};save();vToday();wrapMs()">Start again</button></div>'+vbox('詩 24:1')+'</div>'
+ +'<section style="border-top:12px solid var(--yel)"><div class="w"><h2>Today’s world in a few numbers</h2><div class="fx">'+T.facts.map(function(f){var mx=0;f.b.forEach(function(x){mx=Math.max(mx,x[1])});if(f.u==='%'&&mx>20)mx=100;return '<div><div class="n">'+f.n+'<small> '+f.u+'</small></div><p>'+esc(f.d)+'</p>'+f.b.map(function(x){return '<div class="br"><span>'+x[0]+'</span><div><i style="width:'+(x[1]/mx*100).toFixed(1)+'%"></i></div><em>'+x[1]+(f.bu||'')+'</em></div>'}).join('')+'<p class="sub">'+esc(f.s)+'</p></div>'}).join('')+'</div></div></section>'
+ +'<section style="border-top:12px solid var(--red)"><div class="w"><h2>Modern life: what we gained, what we lost</h2>'+readBar('Life is so convenient now. Why do our hearts still feel empty?')+'<div id="read">'+T.modern.map(function(m){return '<div class="md" style="--c:'+KC[m.k]+'"><h3>'+esc(m.t)+'</h3><div><p>Gained: '+esc(m.a)+'</p><p>Lost: '+esc(m.b)+'</p><p>Living selflessly: '+esc(m.c)+'</p></div></div>'}).join('')+'</div></div></section>';giftDraw(-1)}
+function giftDraw(on){var M=T.morning,h='',pl={},n=0;M.forEach(function(m,i){if(!ST.gift[i])return;var a=xy(m.ll);if(!pl[m.w]){pl[m.w]=1;n++}h+='<circle cx="'+a[0].toFixed(1)+'" cy="'+a[1].toFixed(1)+'" r="'+(i===on?13:8)+'" fill="'+(i===on?'#c8352b':'#f2b632')+'"/>';$('gb'+i).className='on';$('gs'+i).textContent='from '+m.w});
+ $('gm').innerHTML=mapSVG(h);$('gn').textContent=gifts()+' gifts, '+n+' homelands'}
+function gift(i){var m=T.morning[i];ST.gift[i]=1;save();giftDraw(i);$('gi').innerHTML='<h3>'+esc(m.n)+'  from '+esc(m.w)+'</h3><p>'+esc(m.d)+'</p>'+(gifts()===T.morning.length?'<p><b>You have them all. “Every good gift and every perfect gift is from above.” (James 1:17)</b></p>':'');var r=$('gm').getBoundingClientRect();if(r.top<60||r.top>innerHeight*.5)window.scrollBy({top:r.top-70,behavior:'smooth'})}
+
+/* ── Grace ── */
+function vGrace(){title('Grace');app.innerHTML='<section class="hero"><div class="w"><h2>Seeing the grace of God among all nations</h2><p class="sub">From one ancestor to worship before the throne: eight short readings, three minutes each.</p></div></section><div class="w">'+T.grace.map(function(g){return '<button class="gl'+(ST.read['g'+g.id]?' done':'')+'" onclick="go(\'g\','+g.id+')"><i>'+(ST.read['g'+g.id]?'✓':g.id)+'</i><span><b>'+esc(g.t)+'</b>'+esc(g.s)+'</span></button>'}).join('')+'</div><section class="sum"><div class="w"><h3>Three foundations, two cores, one purpose</h3><p>Jesus is my example, the Bible is my standard, the Holy Spirit is my guide; let Jesus be King, let Jesus receive all the glory; build the system that belongs to God. We learn how the nations live so that we may learn to love them.</p></div></section>'}
+function vG(){var i=Math.max(0,Math.min(T.grace.length-1,(+arg||1)-1)),g=T.grace[i],k='g'+g.id;title(g.t);DOC={key:k,t:g.t};
+ app.innerHTML='<img src="../img/e'+[8,1,4,2,5,3,7,8][i]+'.jpg" alt="" style="width:100%;max-height:44vh;object-fit:cover;object-position:50% 85%"><div class="w"><h2>'+esc(g.t)+'</h2><p class="sub">'+esc(g.s)+'</p>'+readBar('Please go deeper into the theme of “'+g.t+'” and give me one practice for this week.')+'<div id="read">'+g.b.map(function(b){return b[0]==='v'?vbox(b[1]):'<p>'+esc(b[1])+'</p>'}).join('')+'<div class="box"><h3>Think about it</h3>'+g.ask.map(function(a){return '<p>'+esc(a)+'</p>'}).join('')+'</div><div class="box"><h3>Pray in faith</h3><p>'+esc(g.pray)+'</p></div></div><div class="acts"><button class="btn r" onclick="ST.read[\''+k+'\']=ST.read[\''+k+'\']?0:1;save();vG();wrapMs();paintHl()">'+(ST.read[k]?'✓ Finished':'I have read this')+'</button>'+(i?'<button class="btn o" onclick="go(\'g\','+i+')">‹ Previous</button>':'')+(i<T.grace.length-1?'<button class="btn o" onclick="go(\'g\','+(i+2)+')">Next ›</button>':'')+'</div></div>'}
+
+/* ── 測驗 ── */
+var QZ=null;
+function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function vQuiz(){title('Quiz');if(!QZ)QZ={q:shuf(T.quiz.slice()).slice(0,10).map(function(q){return {q:q[0],a:q[1],e:q[5],o:shuf(q.slice(1,5))}}),i:0,ok:0};
+ if(QZ.i>=QZ.q.length){if(QZ.ok>(ST.best||0)){ST.best=QZ.ok;save()}app.innerHTML='<div class="w"><h2>You got '+QZ.ok+' of 10 right</h2><p>Your best: '+ST.best+'. '+(QZ.ok>=8?'Well done! Know much, and love much.':'Never mind. Walk the river once more and you will remember.')+'</p><div class="acts"><button class="btn" onclick="QZ=null;vQuiz()">Ten more</button><button class="btn o" onclick="QZ=null;go(\'river\')">Back to the river</button></div></div>';return}
+ var q=QZ.q[QZ.i];QZ.d=0;app.innerHTML='<div class="w q"><p class="sub">Question '+(QZ.i+1)+' of 10</p><h2 style="font-size:1.35em">'+esc(q.q)+'</h2>'+q.o.map(function(o,k){return '<button id="o'+k+'" onclick="qA('+k+')">'+esc(o)+'</button>'}).join('')+'<div id="qn" aria-live="polite"></div></div>'}
+function qA(k){if(QZ.d)return;QZ.d=1;var q=QZ.q[QZ.i],r=q.o[k]===q.a;if(r)QZ.ok++;q.o.forEach(function(o,i){if(o===q.a)$('o'+i).className='ok';else if(i===k)$('o'+i).className='no'});$('qn').innerHTML='<div class="box"><p><b>'+(r?'Correct!':'The answer is: '+esc(q.a))+'</b><br>'+esc(q.e)+'</p></div><button class="btn" style="width:auto;background:var(--teal)" onclick="QZ.i++;vQuiz()">'+(QZ.i<9?'Next ›':'See results')+'</button>'}
+
+/* ── 逐句、畫線 ── */
+function wrapPlain(root){var els=root.querySelectorAll('p,h3'),n=0,i,j,a,h;for(i=0;i<els.length;i++){a=els[i].textContent.match(LANG==='en'?/[^.!?]+[.!?]*[”"’)]*\s*/g:/[^。！？；]+[。！？；]?[」』）]*/g)||[els[i].textContent];h='';for(j=0;j<a.length;j++)h+='<span class="ms" data-s="'+(n++)+'">'+esc(a[j])+'</span>';els[i].innerHTML=h}}
+function wrapMs(){var r=$('read');if(!r)return;if(window.TTS321){try{TTS321.fromDOM(r,{sel:'p,h3',punct:PUNCT})}catch(e){}}if(!r.querySelector('.ms'))wrapPlain(r);r.onclick=function(e){var t=e.target;if(t&&t.classList&&t.classList.contains('ms'))hlPanel(t.getAttribute('data-s'))}}
+function paintHl(){var o=ST.hl[DOC.key]||{},els=document.querySelectorAll('#read .ms'),i,r;for(i=0;i<els.length;i++){r=o[els[i].getAttribute('data-s')];els[i].className='ms'+(r?(' hl-'+r.c+(r.n?' hasn':'')):'')}}
+function msText(s){var els=document.querySelectorAll('#read .ms[data-s="'+s+'"]'),t='',i;for(i=0;i<els.length;i++)t+=els[i].textContent;return t}
+function hlPanel(s){var r=(ST.hl[DOC.key]||{})[s],i,h='<h3>This sentence</h3><blockquote>'+esc(msText(s))+'</blockquote><div>';for(i=0;i<8;i++)h+='<button class="sw hl-'+i+'" aria-label="Highlight color '+(i+1)+'" onclick="hlSet('+s+','+i+')"></button>';
+ sheet(h+'</div><p class="sub" style="margin-bottom:4px">My note</p><textarea id="hln" rows="3" aria-label="My note" placeholder="What does this say to me?">'+esc(r&&r.n||'')+'</textarea><div class="acts"><button class="btn" onclick="hlSet('+s+','+(r?r.c:(ST.hlc||0))+')">Save</button><button class="btn o" onclick="shut();speak('+s+')">Listen from here</button><button class="btn o" onclick="askNow(\'Help me meditate on this sentence: “\'+msText('+s+')+\'”\')">Ask AI</button><button class="btn o" onclick="picOpen(null,msText('+s+'),DOC.t)">Make a card</button><button class="btn o" onclick="share(msText('+s+')+\'\\n—— \'+DOC.t)">Share</button>'+(r?'<button class="btn o" onclick="hlDel('+s+')">Remove highlight</button>':'')+'</div>')}
+function hlSet(s,c){var o=ST.hl[DOC.key]||(ST.hl[DOC.key]={}),n=$('hln')?$('hln').value.trim():'';o[s]={c:c,n:n,t:msText(s),d:DOC.t,at:Date.now()};ST.hlc=c;save();paintHl();shut();toast('Highlighted')}
+function hlDel(s){delete ST.hl[DOC.key][s];save();paintHl();shut()}
+function vMarks(){title('My highlights');var L=[],k,s;for(k in ST.hl)for(s in ST.hl[k])L.push([k,ST.hl[k][s]]);L.sort(function(a,b){return b[1].at-a[1].at});
+ app.innerHTML='<div class="w"><h2>My highlights and notes</h2>'+(L.length?L.map(function(x){var h=x[0].replace('line-食','line-1').replace('line-衣','line-2').replace('line-住','line-3').replace('line-行','line-4').replace('line-育','line-5').replace(/line-[樂乐]/,'line-6').replace(/^g(\d)/,'g-$1');return '<a class="gl" style="text-decoration:none" href="#'+esc(h)+'"><span><b style="font-size:1em"><span class="ms hl-'+(+x[1].c||0)+'">'+esc(x[1].t)+'</span></b>'+(x[1].n?esc(x[1].n)+'<br>':'')+esc(x[1].d)+'</span></a>'}).join(''):'<p>No highlights yet. Tap any sentence as you read to highlight it and write a note.</p>')+'</div>'}
+function copyT(t){function ok(){toast('Copied. Paste it into any messaging app.')}try{navigator.clipboard.writeText(t).then(ok,function(){sheet('<h3>Press and hold to copy</h3><textarea rows="8">'+esc(t)+'</textarea>')})}catch(e){sheet('<h3>Press and hold to copy</h3><textarea rows="8">'+esc(t)+'</textarea>')}}
+function share(t){t+='\n\n321 The History of Human Civilization · Kingdom 321 Air Fellowship\n'+CFG.site+'321lifehistory/';if(navigator.share)try{navigator.share({text:t})['catch'](function(e){if(!e||e.name!=='AbortError')copyT(t)});return}catch(e){}copyT(t)}
+
+/* ── Picture card 16:9 ── */
+var PIC=null;
+function picOpen(k,t,ref){if(k){t=T.verses[k][1];ref=T.verses[k][0]}PIC={t:t,r:ref,e:ST.era};picDraw()}
+function picDraw(){var im=new Image();im.onload=function(){var W=1600,H=900,c=document.createElement('canvas'),g=c.getContext('2d'),F='"'+(LANG==='sc'?'Noto Serif SC","Songti SC':'Noto Serif TC","Songti TC')+'",serif',t=PIC.t,fz,L,i,x,y;c.width=W;c.height=H;g.drawImage(im,0,0,W,H);var a=g.createLinearGradient(0,0,0,H);a.addColorStop(0,'rgba(60,14,22,.86)');a.addColorStop(.62,'rgba(60,14,22,.62)');a.addColorStop(1,'rgba(60,14,22,0)');g.fillStyle=a;g.fillRect(0,0,W,H);
+  for(fz=72;fz>=30;fz-=4){g.font='900 '+fz+'px '+F;L=[''];var W0=LANG==='en'?t.replace(/ /g,' \u0001').split('\u0001'):t.split('');for(i=0;i<W0.length;i++){x=W0[i];if(g.measureText(L[L.length-1]+x).width>W-240&&'，。；：、！？」』）'.indexOf(x)<0)L.push('');L[L.length-1]+=x}if(L.length*fz*1.5<=430)break}
+  g.textAlign='center';g.fillStyle='#fff';y=80+fz;L.forEach(function(s){g.fillText(s,W/2,y);y+=fz*1.5});g.fillStyle='#ffd978';g.font='900 40px '+F;g.fillText(PIC.r,W/2,y+16);g.fillStyle='rgba(60,14,22,.8)';g.fillRect(0,H-58,W,58);g.fillStyle='#fff';g.font='26px '+F;g.fillText('321 The History of Human Civilization · Kingdom 321 Air Fellowship',W/2,H-20);
+  PIC.u=c.toDataURL('image/jpeg',.9);sheet('<h3>Picture card</h3><img src="'+PIC.u+'" alt="Picture card" style="border-radius:12px;margin:12px 0"><p class="sub">Press and hold the picture to save it. Change the background era:</p><div class="scroll">'+T.eras.map(function(e,i){return '<button class="chip'+(PIC.e===i+1?' on':'')+'" onclick="PIC.e='+(i+1)+';picDraw()">'+e.n+'</button>'}).join('')+'</div><div class="acts"><button class="btn" onclick="picShare()">Share picture</button></div>')};im.onerror=function(){toast('The background has not loaded. Please go online and try again.')};im.src='../img/e'+PIC.e+'.jpg'}
+function picShare(){try{var b=atob(PIC.u.split(',')[1]),n=b.length,u=new Uint8Array(n);while(n--)u[n]=b.charCodeAt(n);var f=new File([u],'321card.jpg',{type:'image/jpeg'});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]})['catch'](function(){});return}}catch(e){}toast('Press and hold the picture above, save it, then share.')}
+
+/* ── 小智 ── */
+var QS=['Why do all peoples sing and keep festivals?','Why does God allow so many languages and cultures?','Which traditions can we keep, and which should we lay down?','How can I befriend a neighbor from another culture?','Life is so convenient. Why is my heart still tired?','How can I teach children to respect every people?','How are eating habits and faith connected?','What does it look like to let Jesus be King in food, clothing, home and travel?'];
+function sysP(){return "You are \"Xiaozhi\", a spiritual companion of Kingdom 321 Air Fellowship and a well-read teacher of the history of daily life. You are helping a reader of the app \"321 The History of Human Civilization\", which looks at food, clothing, home, travel, learning and joy: how human life developed, what is distinctive about each people, life today, and the grace of God among all nations. Answer from the 321 vision (three foundations: Jesus is my example, the Bible is my standard, the Holy Spirit is my guide; two cores: let Jesus be King, let Jesus receive all the glory; one purpose: build the system that belongs to God), with humility and selflessness. Be deep but easy to follow, and use good pictures. Keep historical facts reliable, say when something is legend, and say so when you are unsure. Respect every people, avoid stereotypes, do not demean believers of any religion, and hold clearly to the gospel. Always answer in English. Quote the World English Bible with references. Write about 200 to 350 words in short paragraphs with short headings, mark the most important sentence as a quotation with \"> \", and use no tables. If you write a prayer, title it \"Pray in Faith\", write it in the first person so the reader can pray it, and end with \"In the name of the Lord Jesus we pray, Amen.\" If the reader mentions thoughts of self-harm, respond first with gentle care and ask them to contact someone near them and the local emergency number at once."}
+function md(t){t=esc(t).replace(/\r/g,'');return t.split(/\n+/).map(function(l){l=l.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*/g,'');if(!l.trim()||/^-{3,}$/.test(l))return '';if(/^#+\s*/.test(l))return '<h4>'+l.replace(/^#+\s*/,'')+'</h4>';if(/^&gt;\s?/.test(l))return '<blockquote><p>'+l.replace(/^&gt;\s?/,'')+'</p></blockquote>';return '<p>'+l.replace(/^[-・]\s+/,'・')+'</p>'}).join('')}
+function vAsk(){title('Ask AI');app.innerHTML='<div class="w"><div id="cl" aria-live="polite"></div><div id="cin"><textarea id="ct" rows="1" aria-label="Your question for Xiaozhi" placeholder="What would you like to ask?"></textarea><button class="btn" onclick="askGo()">Send</button></div></div>';chatDraw()}
+function chatDraw(){var c=$('cl');if(!c)return;c.innerHTML=(XZ.m.length?XZ.m.map(function(m,i){return '<div class="msg'+(m.role==='user'?' u':'')+'">'+(m.role==='user'?esc(m.content):md(m.content)+'<div class="acts" style="margin:6px 0 0"><button class="btn o" style="min-height:44px" onclick="share(XZ.m['+i+'].content.replace(/[*#>]/g,\'\'))">Share</button></div>')+'</div>'}).join('')+(XZ.busy?'<div class="msg"><p>Thinking…</p></div>':'<div class="acts"><button class="btn o" onclick="XZ.m=[];ST.chat=[];save();chatDraw()">Clear and ask something new</button></div>'):'<h2>Want to know more?</h2><p class="sub">Xiaozhi is an AI and can be wrong. Check important matters and talk with your pastor. Please do not enter private information.</p><div class="acts">'+QS.map(function(q){return '<button class="btn o" style="text-align:left" onclick="askNow(this.textContent)">'+q+'</button>'}).join('')+'</div>')}
+function askGo(){var t=$('ct').value.trim();if(t)askNow(t)}
+function askNow(q){if(XZ.busy){toast('Still answering. Please wait.');return}shut();XZ.m.push({role:'user',content:q});XZ.busy=1;if(cur!=='ask')go('ask');else{$('ct').value='';chatDraw()}xzCall(0,'')}
+function xzCall(n,acc){var ms=XZ.m.slice(-9).map(function(m){return {role:m.role,content:m.content}});while(ms.length&&ms[0].role!=='user')ms.shift();if(acc)ms.push({role:'assistant',content:acc},{role:'user',content:'Please continue exactly where you stopped, without repeating.'});
+ var x=new XMLHttpRequest();x.open('POST',CFG.xz);x.setRequestHeader('Content-Type','application/json');x.timeout=70000;
+ function end(t){XZ.busy=0;if(t)XZ.m.push({role:'assistant',content:t});ST.chat=XZ.m=XZ.m.slice(-30);save();chatDraw();var l=document.querySelectorAll('.msg.u');if(cur==='ask'&&l.length)l[l.length-1].scrollIntoView()}
+ function bad(){if(acc){end(acc);return}if(n<2){setTimeout(function(){xzCall(n+1,'')},[900,1800][n]);return}XZ.busy=0;XZ.m.pop();chatDraw();if($('ct'))$('ct').value=ms[ms.length-1].content;toast('Cannot connect right now. Check your internet and send again later.')}
+ x.onload=function(){var d,t='';try{d=JSON.parse(x.responseText);t=(d.content||[]).map(function(c){return c.text||''}).join('')||d.reply||d.text||''}catch(e){}if(x.status>=400||!t){bad();return}if((d.stop_reason==='max_tokens'||d.stop_reason==='length')&&(acc?xzCall.c:0)<2){xzCall.c=(acc?xzCall.c:0)+1;xzCall(0,acc+t);return}end(acc+t)};x.onerror=x.ontimeout=bad;x.send(JSON.stringify({max_tokens:1600,system:sysP(),messages:ms}))}
+
+/* ── Me ── */
+function cnt(o,r){var n=0,k;for(k in o)if(o[k]&&(!r||r.test(k)))n++;return n}
+function vMe(){title('Me');var m=0,k,V=[['xc','Ava (female)'],['tw','Andrew (male)'],['cn','Sonia (British female)']];for(k in ST.hl)m+=cnt(ST.hl[k]);
+ app.innerHTML='<div class="w"><h2>My journey</h2><div class="pst" style="margin:16px 0"><span><b>'+cnt(ST.read,/^g/)+'</b>readings done</span><span><b>'+cnt(ST.pray)+'</b>peoples prayed for</span><span><b>'+m+'</b>highlights</span><span><b>'+(ST.best||0)+'</b>best quiz score</span></div><div class="acts"><button class="btn" onclick="QZ=null;go(\'quiz\')">Ten-question quiz</button><button class="btn o" onclick="go(\'marks\')">My highlights</button></div>'
+ +'<h2 style="margin-top:30px">Settings</h2><p>Text size</p><div class="scroll">'+['Standard','Large','Larger','Extra large'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>Display</p><div class="scroll"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">Light</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">Dark</button></div><p>Reading voice</p><div class="scroll">'+V.map(function(v){return '<button class="chip'+(ST.tts.voice===v[0]?' on':'')+'" onclick="stopSpeak();ST.tts.voice=\''+v[0]+'\';save();vMe()">'+v[1]+'</button>'}).join('')+'</div>'
+ +'<h2 style="margin-top:30px">More</h2><div class="acts"><button class="btn o" onclick="bgm()">Music</button><button class="btn o" onclick="splash()">Cover</button><button class="btn o" onclick="go(\'help\')">How to use</button><button class="btn o" onclick="go(\'src\')">Sources</button><button class="btn o" onclick="chkUpd(1)">Check for updates</button><button class="btn o" onclick="forceUpd()">Force update</button></div><p>Sister apps</p><div class="acts">'+[['321civilization','Human Civilization'],['321worldhistory','World History'],['321worldgeo','World Geography'],['321universe','The Universe']].map(function(a){return '<a class="btn o" target="_blank" rel="noopener" href="'+CFG.site+a[0]+'/'+(LANG==='tc'?'':LANG+'/')+'">'+a[1]+'</a>'}).join('')+'</div><p class="sub">Version '+APPVER+'<br>Xinpu Friend Church · Kingdom 321 Air Fellowship</p></div>'}
+function vSrc(){title('Sources');app.innerHTML='<div class="w"><h2>Sources and approach</h2><p>Scripture is from the World English Bible (public domain), taken directly from the 321 Interactive Bible data.</p><p>The source of each world figure is printed beneath it: Our World in Data, the International Telecommunication Union, the World Bank and UNESCO, the UN report SOFI 2026, Wycliffe and ProgressBible. The text also cites: about a fifth of food wasted (UN Environment Programme, 2024 report), about 304 million international migrants (UN, 2024), about 270 million out of school (UNESCO, 2026 report) and one person in six affected by loneliness (World Health Organization, 2025).</p><p>The history and customs were compiled from widely accepted general history and ethnography, and many dates are approximate. Every people varies by region, generation and family; a few examples are chosen here, and they cannot speak for everyone.</p><p>The figures are illustrations, not exact records of dress. The map is from Natural Earth (public domain) and takes no position on borders.</p><p>If you find a mistake, please tell your fellowship leader and we will correct it.</p></div>'}
+function vHelp(){title('How to use');var S=[['River','Swipe the picture, or tap ‹ ›, to change era.','Below are six rows: food, clothing, home, travel, learning and joy. Tap one to open it.','Follow one thread from the first era to today, and listen to it read aloud.'],['Peoples','Tap a dot on the map or a figure below it.','Search for coffee, tent or song to see which peoples have it.','Tap Compare to see two peoples side by side.'],['Today','Tap things you used this morning to see where they come from.','Scroll down for world figures and reflections on modern life.'],['Grace','Eight short readings with Scripture, questions and prayer.'],['Highlights and cards','Tap any sentence: pick a color to highlight, write a note, listen, share or make a card.'],['Add to your home screen','iPhone: open in Safari, tap Share, then Add to Home Screen.','Android: open in Chrome, tap ⋮ at the top right, then Add to Home screen.']];app.innerHTML='<div class="w"><h2>How to use</h2>'+S.map(function(s){return '<div class="box"><h3>'+s[0]+'</h3><ol style="margin:0;padding-left:1.4em">'+s.slice(1).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></div>'}).join('')+'</div>'}
+
+/* ── 朗讀 ── */
+var PUNCT=LANG==='en'?'.!?':'。！？；',TTSOK=false,STD321='tw',VNAME={xc:'en-US-AvaMultilingualNeural',tw:'en-US-AndrewMultilingualNeural',cn:'en-GB-SoniaNeural'};
+function ttsClean(t){t=String(t==null?'':t);try{t=TTS321.stripOriginal(t)}catch(e){}if(LANG==='en')return t.replace(/\b321\b/g,'three two one').replace(/[“”]/g,'');t=t.replace(/[「」『』《》〈〉【】]/g,'').replace(/[—─–]+/g,'，');
+ if(window.pron321Prep){try{return pron321Prep(t,STD321,VNAME[ST.tts.voice]||'')}catch(e){}}
+ t=t.replace(/321/g,'三二一');try{t=REF321.speak(t)}catch(e){}try{t=PRON321.fixDiff(t,STD321,(VNAME[ST.tts.voice]||'').slice(0,5))}catch(e){}return t}
+function ttsInit(){if(TTSOK)return true;if(!window.TTS321)return false;try{REF321.init({lang:'en'})}catch(e){}
+ var say=[];if(LANG!=='en'&&!window.pron321Prep)try{say=PRON321.SHARED.concat(SAY321.rules())}catch(e){try{say=SAY321.rules()}catch(e2){}}
+ TTS321.init({worker:CFG.tts,db:'lc321_tts',voices:{xc:{name:VNAME.xc,label:'Ava'},tw:{name:VNAME.tw,label:'Andrew'},cn:{name:VNAME.cn,label:'Sonia'}},defaultVoice:'xc',lang:'en-US',say:say,script:null,chunk:{punct:'.!?\n',min:220,max:520},
+  media:{artist:'Kingdom 321 Air Fellowship',album:APPNAME,icon:'../icon-512-en.png'},settings:{get:function(){return ST.tts},save:save},clean:ttsClean,elFor:function(u){return u&&u.el?u.el:null},keyFor:function(u){return u&&u.key||''},bookmarkKey:'',stillHere:function(sc){return !!$('read')&&(!sc||sc===DOC.key)},toast:toast});TTSOK=true;return true}
+function speak(from){if(!ttsInit()){toast('The reader has not loaded yet. Please try again shortly.');return}var us=TTS321.fromDOM($('read'),{sel:'p,h3',punct:PUNCT}),st=0,i;if(!us.length)return;if(from!=null)for(i=0;i<us.length;i++)if(+us[i].key===from){st=i;break}
+ try{TTS321.play(st?us.slice(st):us,{title:DOC.t,scope:DOC.key})}catch(e){toast('Reading aloud did not work. Please try again.')}}
+function stopSpeak(){try{if(window.TTS321&&TTSOK)TTS321.stop()}catch(e){}}
+function bgm(){if(window.BGM321)BGM321.open();else toast('The music has not loaded. Please go online and try again.')}
+
+/* ── 自動更新（說明見 README）── */
+var UPD={reg:null,target:'',pending:false,tm:0,pfx:'lc321-',k:'lc_upd'};
+function ssG(k){try{return sessionStorage.getItem(k)||''}catch(e){return ''}}
+function ssS(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+function updBusy(){try{
+ if(window.TTS321&&TTSOK&&TTS321.isOn())return 1;if(XZ&&XZ.busy)return 1;
+ if(typeof LV!=='undefined'&&LV&&LV.on)return 1;
+ if(typeof SO!=='undefined'&&SO&&SO.play)return 1;
+ var a=document.activeElement;if(a&&a.value&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&/^(text|search|)$/.test(a.type||''))))return 1;
+ var m=document.querySelectorAll('audio,video'),i;for(i=0;i<m.length;i++)if(!m[i].paused&&!m[i].ended)return 1;
+}catch(e){}return 0}
+function verFetch(ok,fail){var x=new XMLHttpRequest();x.open('GET','../version.json?t='+Date.now(),true);try{x.setRequestHeader('Cache-Control','no-cache')}catch(e){}x.timeout=15000;
+ x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v||''}catch(e){}if(v)ok(v);else if(fail)fail()};
+ x.onerror=x.ontimeout=function(){if(fail)fail()};x.send()}
+function updBar(on){var b=$('updbar');if(!on){if(b)b.parentNode.removeChild(b);return}
+ if(!b){b=document.createElement('div');b.id='updbar';b.setAttribute('role','button');b.style.cssText='position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:98;background:#0f7a78;color:#fff;font-weight:700;text-align:center;padding:14px 12px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer';b.onclick=function(){applyUpdate(ssG(UPD.k)===UPD.target)};document.body.appendChild(b)}
+ b.textContent='A new version is ready. Tap to update.'}
+function reloadFresh(){if(window.__reloading)return;window.__reloading=1;location.replace(location.pathname+'?u='+Date.now()+location.hash)}
+function applyUpdate(hard){updBar(false);toast('Updating…');ssS(UPD.k,UPD.target||'x');
+ if(!hard&&UPD.reg){try{if(UPD.reg.waiting)UPD.reg.waiting.postMessage('skip');UPD.reg.update()}catch(e){}setTimeout(reloadFresh,900);return}
+ ssS(UPD.k+'H',UPD.target||'x');
+ var done=0,fin=function(){if(!done){done=1;reloadFresh()}};
+ try{var p=[];
+  if(window.caches&&caches.keys)p.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf(UPD.pfx)===0}).map(function(k){return caches['delete'](k)}))}));
+  if(UPD.reg)p.push(UPD.reg.unregister());
+  Promise.all(p).then(fin,fin)}catch(e){}
+ setTimeout(fin,1500)}
+function onNewVersion(v){if(!v||v===APPVER)return;UPD.target=v;
+ if(updBusy()){UPD.pending=true;updBar(true);if(!UPD.tm)UPD.tm=setInterval(updIdle,20000);return}
+ if(ssG(UPD.k+'H')===v){updBar(true);return}
+ applyUpdate(ssG(UPD.k)===v)}
+function updIdle(){if(UPD.pending&&!updBusy()){UPD.pending=false;if(UPD.tm){clearInterval(UPD.tm);UPD.tm=0}onNewVersion(UPD.target)}}
+function chkUpd(manual){if(navigator.onLine===false){if(manual)toast('Cannot connect right now. Try again later.');return}
+ try{if(UPD.reg)UPD.reg.update()}catch(e){}
+ verFetch(function(v){if(v===APPVER){if(manual)toast('You have the latest version');return}
+  if(manual){UPD.target=v;applyUpdate(true)}else onNewVersion(v)},function(){if(manual)toast('Cannot connect right now. Try again later.')})}
+function forceUpd(){UPD.target=UPD.target||APPVER;applyUpdate(true)}
+function initUpd(){if(!/^https?:/.test(location.protocol))return;
+ if(/[?&]u=\d+/.test(location.search)&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+ if('serviceWorker' in navigator){var sw=navigator.serviceWorker;
+  sw.register('../sw.js',{updateViaCache:'none'}).then(function(reg){UPD.reg=reg;
+   var track=function(w){if(w)w.addEventListener('statechange',function(){if(w.state==='installed'&&sw.controller)chkUpd()})};
+   track(reg.installing);track(reg.waiting);reg.addEventListener('updatefound',function(){track(reg.installing)})})['catch'](function(){});
+  sw.addEventListener('message',function(e){var d=e.data||{};if(d.t==='sw-updated'&&d.v&&d.v!==APPVER)onNewVersion(d.v)});
+  sw.addEventListener('controllerchange',function(){if(UPD.target&&UPD.target!==APPVER&&!updBusy())reloadFresh()})}
+ setTimeout(chkUpd,2500);setInterval(chkUpd,30*60*1000);
+ document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chkUpd()});
+ window.addEventListener('pageshow',function(e){if(e.persisted)chkUpd()});
+ window.addEventListener('online',function(){chkUpd()})}
+
+
+/* ── 開場 ── */
+function splash(){var d=document.createElement('div');d.id='splash';d.innerHTML='<img src="../img/cover-en.jpg" alt="The History of Human Civilization"><p>Food, clothing, home, travel, learning and joy:<br>seeing the grace of God among all nations.</p><button class="btn r">Enter</button>';d.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d);ST.seen=1;save()};document.body.appendChild(d);d.querySelector('button').focus()}
+/* ── 啟動 ── */
+app=$('app');load();skin();
+var need=2;function ready(){if(--need)return;if(!T||!T.eras){app.innerHTML='<div class="w"><h2>The content did not load</h2><p>Please go online and refresh the page.</p></div>';return}route();if(!ST.seen&&!location.hash)splash();initUpd();if(LANG!=='en')setTimeout(function(){var s=document.createElement('script');s.src='pron321.js?v='+APPVER;document.body.appendChild(s)},2500)}
+getj('data/text.json',function(d){T=d;ready()});getj('../data/map.json',function(d){MAP=d||[];ready()});
+</script>
+</body>
+</html>

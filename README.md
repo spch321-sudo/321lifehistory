@@ -4,6 +4,7 @@
 
 - 繁體：https://spch321-sudo.github.io/321lifehistory/
 - 簡體：https://spch321-sudo.github.io/321lifehistory/sc/
+- English：https://spch321-sudo.github.io/321lifehistory/en/
 
 | 內容 | 來源檔 |
 |---|---|
@@ -22,5 +23,10 @@
 - 封面與圖示：主視覺在 `src/art/cover-tc.jpg`、`cover-en.jpg`，換圖後跑 `python3 tools/icons.py`。
 - `tts321.js`、`bgm321.js`、`spk.css`、`pron321.js` 是各 321 App 共用模組，不在這裡修改。程式一律用 ES5。
 - 存檔鍵 `lc321`，快取前綴 `lc321-`，都不可和別的 App 相同。
+
+## 英文版
+
+- 由 `build.py` 最後執行 `tools/build_en.py` 產生 `en/`。譯文在 `src/en/*.txt`，與中文來源**逐行對齊**：改了中文，要同步改同一行。介面字串在 `src/en/ui.tsv`，小智提示詞在 `src/en/sys.txt`。
+- 經文用 World English Bible，資料放 `/home/claude/web`（或 `WEB321`），取自 321互動聖經的 `bible.en.*.json`（存成 `law.json` 等）。
 
 貴格會新埔教會・國度321空中團契

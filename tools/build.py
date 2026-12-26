@@ -28,36 +28,38 @@ def ref(r):
     VS[r]=[b['zh']+' %d:%d%s'%(c,v1,'-%d'%v2 if v2!=v1 else ''),x];return r
 sp=lambda l,n:(lambda p:p if len(p)==n else BAD.append('欄數 '+l[:24]) or p)([x.strip() for x in l.split('|')])
 KS='食衣住行育樂'
-eras=[dict(n=p[1],y=p[2],s=p[3]) for p in (sp(l,4) for l in lines('src/eras.txt'))]
-life={k:[] for k in KS};cur=None
-for l in lines('src/life.txt'):
-    if l.startswith('## '):p=sp(l[3:],4);cur={'t':p[2],'s':p[3],'p':''};life[p[0]].append(cur);assert int(p[1])==len(life[p[0]])
-    else:cur['p']+=l
-assert all(len(v)==8 for v in life.values())
-L={p[0]:dict(t=p[1],v=ref(p[2]),s=p[3],d=p[4]) for p in (sp(l,5) for l in lines('src/lines.txt'))}
-P=[];ls=lines('src/peoples.txt')
-for i in range(0,len(ls),9):
-    p=sp(ls[i][1:],6);P.append(dict(id=p[0],n=p[1],ct=p[2],ll=[float(x) for x in p[3].split(',')],s=p[4],c=p[5],six=ls[i+1:i+7],g=ls[i+7],pray=ls[i+8]))
-M=[dict(h=p[0],n=p[1],w=p[3],ll=[float(x) for x in p[4].split(',')],d=p[5]) for p in (sp(l,6) for l in lines('src/morning.txt'))]
-MD=[dict(k=p[0],t=p[1],a=p[2],b=p[3],c=p[4]) for p in (sp(l,5) for l in lines('src/modern.txt'))]
-F=[dict(n=p[1],u=p[2],d=p[3],s=p[4],b=[[a.split('=')[0],float(a.split('=')[1])] for a in p[5].split(';') if a],bu=p[6].replace('歲',' 歲')) for p in (sp(l,7) for l in lines('src/facts.txt'))]
-for f in F:
-    for b in f['b']:
-        if b[1]==int(b[1]):b[1]=int(b[1])
-G=[]
-for l in lines('src/grace.txt'):
-    if l.startswith('## '):p=sp(l[3:],3);G.append(dict(id=int(p[0]),t=p[1],s=p[2],b=[],ask=[],pray=''))
-    elif l.startswith('V:'):G[-1]['b'].append(['v',ref(l[2:])])
-    elif l.startswith('ASK:'):G[-1]['ask'].append(l[4:].strip())
-    elif l.startswith('PRAY:'):G[-1]['pray']=l[5:].strip()
-    else:G[-1]['b'].append(['p',l])
-Q=[sp(l,6) for l in lines('src/quiz.txt')]
-for r in('徒 17:26-27','詩 24:1'):ref(r)
-T=dict(eras=eras,life=life,lines=L,peoples=P,morning=M,modern=MD,facts=F,grace=G,quiz=Q,verses=VS,fig=json.load(open(ROOT+'/src/gen/fig.json')))
+def parse(base):
+    eras=[dict(n=p[1],y=p[2],s=p[3]) for p in (sp(l,4) for l in lines(base+'eras.txt'))]
+    life={k:[] for k in KS};cur=None
+    for l in lines(base+'life.txt'):
+        if l.startswith('## '):p=sp(l[3:],4);cur={'t':p[2],'s':p[3],'p':''};life[p[0]].append(cur);assert int(p[1])==len(life[p[0]])
+        else:cur['p']+=l
+    assert all(len(v)==8 for v in life.values())
+    L={p[0]:dict(t=p[1],v=ref(p[2]),s=p[3],d=p[4]) for p in (sp(l,5) for l in lines(base+'lines.txt'))}
+    P=[];ls=lines(base+'peoples.txt')
+    for i in range(0,len(ls),9):
+        p=sp(ls[i][1:],6);P.append(dict(id=p[0],n=p[1],ct=p[2],ll=[float(x) for x in p[3].split(',')],s=p[4],c=p[5],six=ls[i+1:i+7],g=ls[i+7],pray=ls[i+8]))
+    M=[dict(h=p[0],n=p[1],w=p[3],ll=[float(x) for x in p[4].split(',')],d=p[5]) for p in (sp(l,6) for l in lines(base+'morning.txt'))]
+    MD=[dict(k=p[0],t=p[1],a=p[2],b=p[3],c=p[4]) for p in (sp(l,5) for l in lines(base+'modern.txt'))]
+    F=[dict(n=p[1],u=p[2],d=p[3],s=p[4],b=[[a.split('=')[0],float(a.split('=')[1])] for a in p[5].split(';') if a],bu=p[6].replace('歲',' 歲')) for p in (sp(l,7) for l in lines(base+'facts.txt'))]
+    for f in F:
+        for b in f['b']:
+            if b[1]==int(b[1]):b[1]=int(b[1])
+    G=[]
+    for l in lines(base+'grace.txt'):
+        if l.startswith('## '):p=sp(l[3:],3);G.append(dict(id=int(p[0]),t=p[1],s=p[2],b=[],ask=[],pray=''))
+        elif l.startswith('V:'):G[-1]['b'].append(['v',ref(l[2:])])
+        elif l.startswith('ASK:'):G[-1]['ask'].append(l[4:].strip())
+        elif l.startswith('PRAY:'):G[-1]['pray']=l[5:].strip()
+        else:G[-1]['b'].append(['p',l])
+    Q=[sp(l,6) for l in lines(base+'quiz.txt')]
+    for r in('徒 17:26-27','詩 24:1'):ref(r)
+    return dict(eras=eras,life=life,lines=L,peoples=P,morning=M,modern=MD,facts=F,grace=G,quiz=Q,fig=json.load(open(ROOT+'/src/gen/fig.json')))
+T=parse('src/');T['verses']=VS
 def dump(o):return json.dumps(o,ensure_ascii=False,separators=(',',':'))
 wr('data/text.json',dump(T))
 tpl=rd('tools/index.html').replace('@@UPD@@',rd('tools/upd.js')).replace('@@VER@@',VER)
-wr('index.html',tpl.replace('@@LANG@@','tc').replace('@@SWT@@','简'));wr('sw.js',rd('tools/sw.js').replace('@@VER@@',VER));wr('version.json',json.dumps({'v':VER}))
+wr('index.html',tpl.replace('@@LANG@@','tc').replace('@@SWT@@','繁'));wr('sw.js',rd('tools/sw.js').replace('@@VER@@',VER));wr('version.json',json.dumps({'v':VER}))
 man=dict(name='321生活文明史',short_name='321生活文明史',description='食衣住行育樂，看見上帝在萬國萬民的恩典',start_url='./index.html',scope='./',display='standalone',background_color='#9e2b33',theme_color='#9e2b33',lang='zh-TW',icons=[dict(src='icon-192.png',sizes='192x192',type='image/png',purpose='any'),dict(src='icon-512.png',sizes='512x512',type='image/png',purpose='any'),dict(src='icon-maskable-512.png',sizes='512x512',type='image/png',purpose='maskable')])
 wr('manifest.json',dump(man))
 from opencc import OpenCC
@@ -77,6 +79,8 @@ wr('sc/index.html',h)
 m2=json.loads(sc(dump(man)));m2['lang']='zh-CN'
 for ic in m2['icons']:ic['src']='../'+ic['src']
 wr('sc/manifest.json',dump(m2))
+exec(rd('tools/build_en.py'))
+P=T['peoples'];M=T['morning'];G=T['grace'];Q=T['quiz'];life=T['life']
 print('版本',VER,'民族',len(P),'早晨',len(M),'短文',len(G),'題庫',len(Q),'經文',len(VS),'字數',sum(len(c['p']) for v in life.values() for c in v))
 if BAD:print('!!',BAD)
 # 內文引號裡的經文片段核對（人工挑選）

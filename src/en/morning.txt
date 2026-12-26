@@ -1,0 +1,17 @@
+6:30|The numbers on your phone|num|India|25,82|The digits 0 to 9 began in India. Arab scholars carried them to Europe, so we call them Arabic numerals.
+6:32|Cotton quilt and pajamas|cot|the Indus Valley|27,68|People here grew and wove cotton more than four thousand years ago; the peoples of Peru learned it on their own.
+6:35|A bar of soap|soap|Syria|36,37|Aleppo has made soap from olive and laurel oil for many generations.
+6:38|Toilet paper|paper|China|34.7,112.5|Cai Lun improved papermaking in the Han dynasty, and the Chinese were also the first to use paper in the washroom.
+6:45|The jeans you put on|jean|the United States|39,-120|In 1873 two immigrants, one from Germany and one from Latvia, made riveted work pants for miners.
+6:50|A slice of bread|bread|the Fertile Crescent|37,40|Wheat was first grown here and then walked into kitchens everywhere.
+6:51|A bowl of rice|rice|China|30,120|People of the lower Yangtze were planting rice very early, in fields that mirror the sky.
+6:53|An egg|egg|Southeast Asia|17,102|The chicken's ancestor is the red junglefowl of the Southeast Asian forest.
+6:55|Tomatoes with your eggs|tom|Mexico|19,-99|The tomato's wild cousins grow in the Andes, and the peoples of Mexico brought it into the garden.
+6:58|A banana|ban|New Guinea|-6,145|People here were tending bananas thousands of years ago.
+7:00|A cup of coffee|cof|Ethiopia|7,36|Coffee grew wild in these highland forests, and people in Yemen later brewed it as a drink.
+7:01|Or a cup of tea|tea|China|25,101|Tea comes from the mountains of southwest China, and Yunnan still has many ancient tea trees.
+7:03|A piece of chocolate|choc|the Amazon and Central America|-4,-78|Cacao came from the upper Amazon, Central Americans made it a drink, and Europeans added sugar.
+7:10|A clear drinking glass|glas|the coast of Syria and Israel|33,35.5|In the first century BC craftsmen here began to blow glass, and cups became affordable.
+7:15|The book in your bag|book|Germany|50,8.3|Gutenberg's movable type sent books into ordinary homes.
+7:20|The bicycle at the door|bike|England|52.4,-1.5|The safety bicycle made in Coventry in 1885 set the shape we ride today.
+7:30|A day of rest each week|rest|Israel|31.8,35.2|One day in seven comes from God's own rest; the Lord's Day remembers that Christ rose.

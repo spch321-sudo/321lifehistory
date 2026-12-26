@@ -1,0 +1,8 @@
+1|First Peoples|Ancient times|Gathered around a fire, people learned to farm, to herd and to tell stories.
+2|River Civilizations|c. 3000–1000 BC|Walls rose beside great rivers, and people gained writing, scales and sails.
+3|Classical Empires|c. 600 BC–AD 400|Great roads joined the nations, and the gospel walked out along them.
+4|Silk Road and Middle Ages|c. 500–1400|Camels and monsoon winds carried tea, paper and spices from hand to hand.
+5|Sail and Print|c. 1450–1750|Books multiplied and the oceans shrank, and sin boarded the same ships.
+6|Industrial Age|c. 1760–1900|Machines outran human hands, and people began to wake to the clock.
+7|Twentieth Century|1900–1990|Homes gained lamps, refrigerators and radios, and the world fought two great wars.
+8|Today|1990 to now|The whole world fits in our palm, yet hearts are not always closer.

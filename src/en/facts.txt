@@ -1,0 +1,6 @@
+life|73|years|Average life expectancy worldwide; in 1900 it was only 32|Our World in Data (2023)|1900=32;2023=73|
+net|74|%|People using the internet; in 1997 it was only 2%|International Telecommunication Union (2025)|1997=2;2009=25;2019=53;2025=74|%
+read|88|%|Adults who can read and write|World Bank and UNESCO (2024)||
+hung|7.8|%|People facing hunger, about 645 million; in 2024 it was 8.1%|Five UN agencies, SOFI 2026 (2025)|2022=8.6;2024=8.1;2025=7.8|%
+off|2.2|billion|People still without internet access|International Telecommunication Union (2025)||
+bib|792|languages|Have the whole Bible, out of about 7,393 languages in the world|Wycliffe UK and ProgressBible (January 2026)||
