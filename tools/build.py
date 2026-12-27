@@ -2,7 +2,7 @@
 # 321生活文明史：python3 tools/build.py
 import json,re,os,io,time
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));CUV=os.environ.get('CUV321','/home/claude/cuv')
-VER='1.0.'+time.strftime('%Y%m%d%H%M',time.gmtime(time.time()+8*3600))
+VER='2.0.'+time.strftime('%Y%m%d%H%M',time.gmtime(time.time()+8*3600))
 def rd(p):return io.open(ROOT+'/'+p,encoding='utf-8').read()
 def wr(p,s):
     p=ROOT+'/'+p;os.makedirs(os.path.dirname(p),exist_ok=True);io.open(p,'w',encoding='utf-8').write(s)
@@ -25,6 +25,8 @@ def ref(r):
     if not all(t):BAD.append(r)
     x=''.join(t)
     if x.count('」')>x.count('「'):x=x.rstrip('」')
+    if x.count('』')>x.count('『'):x=x.rstrip('』」')
+    if x.count('「')>x.count('」') and x[0]=='「':x=x[1:]
     VS[r]=[b['zh']+' %d:%d%s'%(c,v1,'-%d'%v2 if v2!=v1 else ''),x];return r
 sp=lambda l,n:(lambda p:p if len(p)==n else BAD.append('欄數 '+l[:24]) or p)([x.strip() for x in l.split('|')])
 KS='食衣住行育樂'
@@ -53,8 +55,35 @@ def parse(base):
         elif l.startswith('PRAY:'):G[-1]['pray']=l[5:].strip()
         else:G[-1]['b'].append(['p',l])
     Q=[sp(l,6) for l in lines(base+'quiz.txt')]
+    cur=None
+    for l in lines(base+'deep.txt'):
+        if l.startswith('## '):p=l[3:].split('|');cur=life[p[0]][int(p[1])-1];cur['d']=[]
+        else:cur['d'].append(l)
+    assert all(len(c.get('d',[]))==3 for v in life.values() for c in v)
+    X={p[0]:p for p in (sp(l,6) for l in lines(base+'more.txt'))}
+    for p in P:x=X[p['id']];p.update(hi=x[1],mn=x[2],fe=x[3],say=x[4],ln=x[5])
+    TR=[]
+    for l in lines(base+'trips.txt'):
+        if l.startswith('## '):
+            p=sp(l[3:],4);TR.append(dict(id=p[0],t=p[1],s=p[2],r=[[a.split(',')[0],float(a.split(',')[1]),float(a.split(',')[2])] for a in p[3].split(';')],b=[],gr=''))
+        elif l.startswith('GR:'):TR[-1]['gr']=l[3:].strip()
+        else:TR[-1]['b'].append(l)
+    RI=[]
+    for l in lines(base+'rites.txt'):
+        if l.startswith('## '):p=sp(l[3:],5);RI.append(dict(id=p[0],t=p[1],s=p[2],f=p[3].split(','),c=p[4],b=[],ask=[]))
+        elif l.startswith('V:'):RI[-1]['b'].append(['v',ref(l[2:])])
+        elif l.startswith('ASK:'):RI[-1]['ask'].append(l[4:].strip())
+        else:RI[-1]['b'].append(['p',l])
+    IS=[]
+    for l in lines(base+'issues.txt'):
+        if l.startswith('## '):p=sp(l[3:],3);IS.append(dict(id=p[0],t=p[1],s=p[2],a='',b='',v='',d=''))
+        elif l.startswith('V:'):IS[-1]['v']=ref(l[2:])
+        elif l.startswith('DO:'):IS[-1]['d']=l[3:].strip()
+        elif not IS[-1]['a']:IS[-1]['a']=l
+        else:IS[-1]['b']=l
+    LE=[dict(id=p[0],t=p[1],s=p[7],l=p[2],ice=p[3],v=ref(p[4]),q=[p[5],p[6]],d=p[7]) for p in (sp(l,8) for l in lines(base+'lessons.txt'))]
     for r in('徒 17:26-27','詩 24:1'):ref(r)
-    return dict(eras=eras,life=life,lines=L,peoples=P,morning=M,modern=MD,facts=F,grace=G,quiz=Q,fig=json.load(open(ROOT+'/src/gen/fig.json')))
+    return dict(eras=eras,life=life,lines=L,peoples=P,morning=M,modern=MD,facts=F,grace=G,quiz=Q,trips=TR,rites=RI,issues=IS,lessons=LE,fig=json.load(open(ROOT+'/src/gen/fig.json')))
 T=parse('src/');T['verses']=VS
 def dump(o):return json.dumps(o,ensure_ascii=False,separators=(',',':'))
 wr('data/text.json',dump(T))
@@ -81,6 +110,6 @@ for ic in m2['icons']:ic['src']='../'+ic['src']
 wr('sc/manifest.json',dump(m2))
 exec(rd('tools/build_en.py'))
 P=T['peoples'];M=T['morning'];G=T['grace'];Q=T['quiz'];life=T['life']
-print('版本',VER,'民族',len(P),'早晨',len(M),'短文',len(G),'題庫',len(Q),'經文',len(VS),'字數',sum(len(c['p']) for v in life.values() for c in v))
+print('版本',VER,'民族',len(P),'早晨',len(M),'短文',len(G),'題庫',len(Q),'經文',len(VS),'字數',len(re.findall('[\u3400-\u9fff]',dump(T))))
 if BAD:print('!!',BAD)
 # 內文引號裡的經文片段核對（人工挑選）

@@ -251,10 +251,12 @@ PP=[('cn','#c8352b',1,'bun','#f2c84b',''),('tw','#2f6fae',1,'flower','#f7e2a6','
 ('my','#00897b',2,'peci','#f2d27a','give'),('in','#e08a00',3,'turban','#c2185b','carry'),('ir','#1f8a8a',1,'scarf','#b84a62',''),('tr','#a8323f',1,'cap','#f0d9a8','give'),('ar','#f3ead8',2,'kef','#b5651d','give'),
 ('il','#e9edf5',1,'kipa','#2c5aa0','carry'),('eg','#fbf3e0',2,'turban','#1f8a8a',''),('et','#fbfaf4',3,'scarf','#2e8b57','give'),('gh','#d4a017',4,'wrap','#1f7a44',''),('ke','#c0282f',4,'bald','#49b3d6','up'),
 ('gr','#eef3f8',1,'wreath','#2a7fc0',''),('it','#2f7d4f',1,'','#f2ead8','give'),('de','#6d5a3a',0,'cap','#c8402b',''),('gb','#32407b',0,'top','#c8a24a',''),('se','#1f5fbf',0,'point','#d9342b',''),
-('us','#3b5ba5',4,'wide','#f0e6d2',''),('mx','#c2185b',2,'som','#3fae7a','up'),('pe','#a0522d',2,'chullo','#f2b632',''),('iu','#3f8fb0',1,'hood','#f4ead6',''),('nz','#5b3a26',2,'feather','#e9dfc8','')]
+('us','#3b5ba5',4,'wide','#f0e6d2',''),('mx','#c2185b',2,'som','#3fae7a','up'),('pe','#a0522d',2,'chullo','#f2b632',''),('iu','#3f8fb0',1,'hood','#f4ead6',''),('nz','#5b3a26',2,'feather','#e9dfc8',''),
+('ha','#a3264a',1,'long','#f2d27a','give'),('kz','#1a7f9c',1,'point','#f2d27a',''),('np','#c8402b',2,'peci','#f0d9a8','carry'),('pk','#f0f0e6',2,'scarf','#2d6a3e',''),('ng','#3b5aa8',4,'wrap','#f2b632','up'),('za','#b5562f',4,'band','#f2d27a',''),
+('fr','#2f3f7a',0,'peci','#f3ead8','give'),('es','#c2352b',1,'flower','#22222c','up'),('ru','#f3ead8',0,'mob','#c8352b','carry'),('br','#1c9a4f',3,'','#f2d02a','up'),('gt','#6f2c91',2,'long','#f28a32','carry'),('to','#a61e2e',3,'flower','#d9b27a','')]
 import json
-HAIR={'de':'#a8672c','se':'#c99a4a','gb':'#6b3d1c'}
+HAIR={'fr':'#7a4a28','ru':'#b5803c','de':'#a8672c','se':'#c99a4a','gb':'#6b3d1c'}
 fig={k:'<svg viewBox="-34 -122 68 128" aria-hidden="true">'+man(robe,sk,HAIR.get(k,'#2a1d18'),hat,tr,pose)+'</svg>' for k,robe,sk,hat,tr,pose in PP}
 if not os.path.isdir(R+'/src/gen'):os.makedirs(R+'/src/gen')
 json.dump(fig,io.open(R+'/src/gen/fig.json','w'))
-io.open('/tmp/pp.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 800 320"><rect width="800" height="320" fill="#f3efe9"/>'+''.join(g(45+(i%15)*51,140+(i//15)*150,1,man(a[1],a[2],HAIR.get(a[0],'#2a1d18'),a[3],a[4],a[5])) for i,a in enumerate(PP))+'</svg>')
+io.open('/tmp/pp.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 800 470"><rect width="800" height="470" fill="#f3efe9"/>'+''.join(g(45+(i%15)*51,140+(i//15)*150,1,man(a[1],a[2],HAIR.get(a[0],'#2a1d18'),a[3],a[4],a[5])) for i,a in enumerate(PP))+'</svg>')

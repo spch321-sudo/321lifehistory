@@ -3,12 +3,12 @@ WEB=os.environ.get('WEB321','/home/claude/web')
 def _en():
     if not os.path.exists(WEB+'/law.json'):print('!! 找不到英文聖經（WEB），略過英文版');return
     CJK=re.compile('[\u3400-\u9fff]')
-    for f in('eras','life','lines','peoples','morning','modern','facts','quiz','grace'):
+    for f in('eras','life','lines','peoples','morning','modern','facts','quiz','grace','deep','more','trips','rites','issues','lessons'):
         a,b=lines('src/%s.txt'%f),lines('src/en/%s.txt'%f)
         if len(a)!=len(b):print('!! 英文行數',f,len(a),len(b));return
         for i,(x,y) in enumerate(zip(a,b)):
             if x.count('|')!=y.count('|'):print('!! 英文欄數',f,i+1,y[:40])
-            if y[:2]!='V:' and CJK.search(y[4:]) and not re.match(r'^.\|[^|]*\|\S+ \d+:[\d-]+\|',y):print('!! 英文有中文',f,i+1,y[:40])
+            if y[:2]!='V:' and f not in('more','lessons') and y[:2]!='##' and CJK.search(y[4:]) and not re.match(r'^.\|[^|]*\|\S+ \d+:[\d-]+\|',y):print('!! 英文有中文',f,i+1,y[:40])
     E=parse('src/en/');wb={}
     for sh in('law','hist','poet','proph','nt'):wb.update(json.load(io.open(WEB+'/%s.json'%sh,encoding='utf-8')))
     def wv(bid,c,v):
